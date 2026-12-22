@@ -51,6 +51,8 @@ export default function admin() {
             if (route === 'POST /admin/api/photos/') return send(200, { src: await library.add(url.searchParams.get('name') ?? '', await readBody(request)) });
             if (route === 'DELETE /admin/api/photos/') return send(200, { ok: !(await library.remove(url.searchParams.get('src'))) });
             if (route === 'PUT /admin/api/slots/') return send(200, { ok: !(await library.assign(JSON.parse(await readBody(request)))) });
+            const itemAction = { 'PUT /admin/api/items/': library.saveItem, 'DELETE /admin/api/items/': library.removeItem, 'POST /admin/api/items/move/': library.moveItem }[route];
+            if (itemAction) return send(200, { ok: !(await itemAction(JSON.parse(await readBody(request)))) });
             return send(404, { error: 'No existe.' });
           } catch (error) {
             if (!(error instanceof UserError)) console.error(error);

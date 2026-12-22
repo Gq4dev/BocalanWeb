@@ -39,9 +39,13 @@ nav [aria-current] { background: var(--vest) !important; color: #fff; font-weigh
 .grid .btn { margin-top: .7rem; padding: .4rem .8rem; }
 .warn { color: #8a4b00 !important; font-weight: 700; }
 .filters { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-bottom: 1.25rem; }
-input[type='search'], textarea { width: 100%; padding: .6rem .75rem; border: 1px solid #6d7690; border-radius: .5rem; }
+input[type='search'], #fields input, textarea { width: 100%; padding: .6rem .75rem; border: 1px solid #6d7690; border-radius: .5rem; }
 .filters input[type='search'] { width: 18rem; max-width: 100%; }
 .filters label { display: flex; gap: .4rem; align-items: center; }
+.list-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin: 2.75rem 0 1.25rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.list-head h2 { font-size: 1.25rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .4rem; }
+#fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: .9rem 1rem; }
 dialog { width: min(70rem, calc(100vw - 2rem)); height: calc(100vh - 3rem); padding: 0; border: 0; border-radius: 1rem; }
 dialog::backdrop { background: #1f3357b3; }
 .pick { display: grid; grid-template-rows: auto 1fr auto; height: 100%; }
@@ -80,7 +84,7 @@ dialog::backdrop { background: #1f3357b3; }
     </div>
     <div class="pick-body"><div class="filters"><input type="search" placeholder="Buscar por nombre o sección" aria-label="Buscar foto" id="pick-search" /></div><ul class="grid"></ul></div>
     <div class="pick-foot">
-      <label id="alt-field"><span>Descripción de la foto</span><textarea rows="2" id="alt"></textarea><small>La leen las personas ciegas con su lector de pantalla. Contá qué se ve.</small></label>
+      <div id="fields"></div>
       <button type="button" class="btn" id="save">Guardar</button>
     </div>
   </form>
@@ -120,15 +124,32 @@ function pagesView() {
     if (title === page) button.setAttribute('aria-current', 'page');
     return button;
   }));
-  const cards = slots.map((item) => {
+  const card = (item) => {
     const photo = info(item.src);
-    return el('li', {}, image(item.src), el('h3', { textContent: item.label }),
-      item.alt === null ? null : el('p', { textContent: item.alt }),
+    const list = item.list && listOf(item.list);
+    const last = item.list && data.slots.filter((other) => other.list === item.list).length - 1;
+    const label = item.list ? item.values.name ?? item.values.title ?? item.label : item.label;
+    const action = (text, about, className, onclick, disabled = false) => el('button', { type: 'button', className: `btn ${className}`, textContent: text, ariaLabel: about, disabled, onclick });
+    return el('li', {}, image(item.src), el('h3', { textContent: label }),
+      ...['role', 'text', 'source', 'alt'].filter((key) => item.values[key]).map((key) => el('p', { textContent: item.values[key] })),
       !photo ? el('p', { className: 'warn', textContent: 'Falta el archivo de esta foto' }) : item.alt !== null && photo.width < 700 && !/logo/i.test(item.label) ? el('p', { className: 'warn', textContent: `Es chica (${photo.width} px): puede verse borrosa` }) : null,
-      el('button', { type: 'button', className: 'btn', textContent: 'Cambiar', ariaLabel: `Cambiar ${item.label}`, onclick: () => open(item) }));
-  });
-  return [nav, el('div', { className: 'view' }, el('div', { className: 'view-head' }, el('h2', { textContent: page }), el('a', { href: slots[0].url, target: '_blank', textContent: 'Ver la página' })), el('ul', { className: 'grid' }, ...cards))];
+      el('div', { className: 'actions' },
+        action(list ? 'Editar' : 'Cambiar', `${list ? 'Editar' : 'Cambiar'} ${label}`, '', () => open(item)),
+        list && action('Quitar', `Quitar ${label}`, 'danger', () => removeItem(item, label)),
+        list && last > 0 && action('←', `Mover ${label} antes`, 'light', () => move(item, -1), item.index === 0),
+        list && last > 0 && action('→', `Mover ${label} después`, 'light', () => move(item, 1), item.index === last)));
+  };
+  const single = slots.filter((item) => !item.list);
+  const lists = data.lists.filter((list) => list.page === page).flatMap((list) => [
+    el('div', { className: 'list-head' }, el('h2', { textContent: list.title }), el('button', { type: 'button', className: 'btn yellow', textContent: list.add, onclick: () => open({ list: list.id, page: list.page, label: list.add, fields: list.fields, values: {}, src: null, index: null }) })),
+    el('ul', { className: 'grid' }, ...slots.filter((item) => item.list === list.id).map(card)),
+  ]);
+  return [nav, el('div', { className: 'view' }, el('div', { className: 'view-head' }, el('h2', { textContent: page }), el('a', { href: slots[0].url, target: '_blank', textContent: 'Ver la página' })), single.length ? el('ul', { className: 'grid' }, ...single.map(card)) : null, ...lists)];
 }
+const listOf = (id) => data.lists.find((list) => list.id === id);
+const change = (method, url, body, text) => run(async () => { await api(method, url, JSON.stringify(body)); await load(); render(); say(text); });
+const removeItem = (item, label) => confirm(`¿Quitar "${label}" de ${item.page}? La foto queda en la galería.`) && change('DELETE', 'items/', { list: item.list, index: item.index, was: item.values }, 'Quitado.');
+const move = (item, by) => change('POST', 'items/move/', { list: item.list, index: item.index, was: item.values, by }, 'Orden guardado.');
 function libraryView() {
   const list = el('ul', { className: 'grid' });
   const count = el('span');
@@ -152,17 +173,21 @@ const remove = (photo) => confirm(`¿Borrar ${name(photo.src)}? Se elimina el ar
 function open(item) {
   slot = item; chosen = item.src;
   $('#pick-title').textContent = `${item.page}: ${item.label}`;
-  $('#alt-field').hidden = item.alt === null;
-  $('#alt').value = item.alt ?? '';
+  $('#fields').replaceChildren(...item.fields.map((field) => el('label', {}, el('span', { textContent: field.label + (field.required ? ' *' : '') }),
+    el(field.long ? 'textarea' : 'input', { name: field.key, value: item.values[field.key] ?? '', ...(field.long ? { rows: 2 } : { type: field.type ?? 'text' }) }),
+    field.help ? el('small', { textContent: field.help }) : null)));
   $('#pick-search').value = '';
   picks(); dialog.showModal();
   $('.pick-body').scrollTop = 0;
 }
+const input = (key) => $(`#fields [name="${key}"]`);
+/** A description written for the previous photo does not fit a new one. */
+const suggestAlt = (src) => { if (input('alt') && input('alt').value === (slot.values.alt ?? '')) input('alt').value = data.slots.find((item) => item.src === src && item.alt)?.alt ?? ''; };
 function picks() {
   const photos = data.photos.filter((photo) => matches(photo, $('#pick-search').value)).sort((a, b) => (b.src === slot.src) - (a.src === slot.src) || b.added - a.added);
   $('.pick .grid').replaceChildren(...photos.map((photo) => {
     const button = el('button', { type: 'button', ariaPressed: String(photo.src === chosen), onclick: () => {
-      if (chosen !== photo.src && $('#alt').value === slot.alt) $('#alt').value = data.slots.find((item) => item.src === photo.src && item.alt)?.alt ?? '';
+      if (chosen !== photo.src) suggestAlt(photo.src);
       chosen = photo.src;
       document.querySelectorAll('.pick .grid button').forEach((other) => (other.ariaPressed = String(other === button)));
     } }, image(photo.src), el('small', { textContent: `${photo.src === slot.src ? 'Actual: ' : ''}${name(photo.src)} (${photo.width} px)` }));
@@ -170,7 +195,10 @@ function picks() {
   }));
 }
 $('#save').onclick = () => run(async () => {
-  await api('PUT', 'slots/', JSON.stringify({ file: slot.file, path: slot.path, src: chosen, alt: slot.alt === null ? undefined : $('#alt').value }));
+  if (!chosen) throw new Error('Elegí una foto.');
+  const values = Object.fromEntries(slot.fields.map((field) => [field.key, input(field.key).value]));
+  if (slot.list) await api('PUT', 'items/', JSON.stringify({ list: slot.list, index: slot.index, was: slot.values, values, src: chosen }));
+  else await api('PUT', 'slots/', JSON.stringify({ file: slot.file, path: slot.path, src: chosen, alt: values.alt }));
   await load(); dialog.close(); render(); say('Guardado. Ya se ve en tu sitio local.');
 });
 $('#pick-search').oninput = picks;
@@ -182,7 +210,7 @@ $('#files').onchange = () => run(async () => {
   let last;
   try {
     for (const [i, file] of files.entries()) { say(`Subiendo ${i + 1} de ${files.length}…`); last = (await api('POST', `photos/?name=${encodeURIComponent(file.name)}`, file)).src; }
-  } finally { await load(); if (dialog.open) { $('#pick-search').value = ''; if (last) { chosen = last; if ($('#alt').value === slot.alt) $('#alt').value = ''; } picks(); } else { view = 'library'; render(); } }
+  } finally { await load(); if (dialog.open) { $('#pick-search').value = ''; if (last) { suggestAlt(last); chosen = last; } picks(); } else { view = 'library'; render(); } }
   say(files.length === 1 ? 'Foto subida.' : `${files.length} fotos subidas.`);
 });
 document.querySelectorAll('[data-view]').forEach((tab) => (tab.onclick = () => { view = tab.dataset.view; render(); }));

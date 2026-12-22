@@ -15,5 +15,15 @@
     { "id": "x4mQAa7Vnak", "title": "Cinco chicos con autismo recibieron a su perro de asistencia" },
     { "id": "ihEIaNTy37s", "title": "Video institucional de Bocalán Argentina" }
   ],
+  "instagram": {
+    "title": "De nuestro Instagram",
+    "url": "https://www.instagram.com/bocalanargentina/",
+    "label": "Seguinos en Instagram",
+    "items": [
+      { "title": "Presentamos el programa de perros de asistencia judicial", "url": "https://www.instagram.com/reel/DgiCkGJu8oM/", "src": "/images/fotos/instagram-perros-judiciales.webp" },
+      { "title": "Acompañados en la espera antes de declarar", "url": "https://www.instagram.com/reel/DghUjslx3tZ/", "src": "/images/fotos/instagram-espera-antes-de-declarar.webp" },
+      { "title": "Si lleva arnés o chaleco, está trabajando", "url": "https://www.instagram.com/reel/Dgf6HP4Ioyq/", "src": "/images/fotos/instagram-esta-trabajando.webp" }
+    ]
+  },
   "hidden": ["7e9TQpZ7MJs", "vIIemuB2RSM", "TplI9TiAli4", "3p1sFIoJdDQ"]
 }

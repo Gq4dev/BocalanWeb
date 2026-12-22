@@ -1,12 +1,12 @@
 ---
-import type { Video } from '../videos';
-interface Props { videos: Video[] }
+import type { VideoCard } from '../videos';
+interface Props { videos: VideoCard[] }
 ---
 <ul class="news">
   {Astro.props.videos.map((video) => (
-    <li>
-      <a href={`https://www.youtube.com/watch?v=${video.id}`} data-video={video.id}>
-        <span class="thumb"><img src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`} width="480" height="360" alt="" loading="lazy" /><span class="play" aria-hidden="true"></span></span>
+    <li class:list={{ tall: video.tall }}>
+      <a href={video.url} data-video={video.embed}>
+        <span class="thumb"><img src={video.cover} width="480" height={video.tall ? 600 : 360} alt="" loading="lazy" /><span class="play" aria-hidden="true"></span></span>
         <h3>{video.title}</h3>
         {video.source && <small>Video de {video.source}</small>}
       </a>
@@ -14,13 +14,13 @@ interface Props { videos: Video[] }
   ))}
 </ul>
 <script>
-  // The player only loads when someone asks for it. Without JavaScript the link opens YouTube.
+  // The player only loads when someone asks for it. Without JavaScript the link opens the original site.
   document.querySelectorAll<HTMLAnchorElement>('[data-video]').forEach((link) =>
     link.addEventListener('click', (event) => {
       if (event.ctrlKey || event.metaKey || event.shiftKey) return;
       event.preventDefault();
       const frame = document.createElement('iframe');
-      frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.video}?autoplay=1`;
+      frame.src = link.dataset.video!;
       frame.title = link.querySelector('h3')!.textContent!;
       frame.allow = 'autoplay; encrypted-media; picture-in-picture';
       frame.allowFullscreen = true;

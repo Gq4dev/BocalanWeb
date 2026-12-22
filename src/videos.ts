@@ -2,6 +2,16 @@ import data from './data/videos.json';
 import news from './data/news.json';
 
 export interface Video { id: string; title: string; source?: string }
+/** What the list needs to show a video from any site. */
+export interface VideoCard { title: string; source?: string; url: string; embed: string; cover: string; tall?: boolean }
+
+export const youtube = ({ id, title, source }: Video): VideoCard => ({
+  title,
+  source,
+  url: `https://www.youtube.com/watch?v=${id}`,
+  embed: `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`,
+  cover: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
+});
 
 const decode = (text: string) =>
   text.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
@@ -22,5 +32,12 @@ async function newUploads(): Promise<Video[]> {
   }
 }
 
-export const channelVideos: Video[] = [...(await newUploads()), ...data.videos];
-export const homeVideos: Video[] = data.home.map((id) => data.videos.find((video) => video.id === id)!);
+export const channelVideos = [...(await newUploads()), ...data.videos].map(youtube);
+export const instagramVideos: VideoCard[] = data.instagram.items.map((item) => ({
+  title: item.title,
+  url: item.url,
+  embed: `https://www.instagram.com/p/${item.url.match(/\/(?:p|reel|tv)\/([\w-]+)/)![1]}/embed/`,
+  cover: item.src,
+  tall: true,
+}));
+export const homeVideos = data.home.map((id) => youtube(data.videos.find((video) => video.id === id)!));

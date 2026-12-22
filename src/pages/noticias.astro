@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import VideoList from '../components/VideoList.astro';
 import channel from '../data/videos.json';
-import { channelVideos } from '../videos';
+import { channelVideos, instagramVideos, youtube } from '../videos';
 import data from '../data/news.json';
 import { size } from '../images';
 const { title, intro, articles, videosTitle, videos } = data;
@@ -30,10 +30,19 @@ const { title, intro, articles, videosTitle, videos } = data;
       <VideoList videos={channelVideos} />
     </div>
   </section>
+  <section class="reels" id="instagram">
+    <div class="wrap">
+      <div class="videos-head">
+        <h2>{channel.instagram.title}</h2>
+        <a class="button button-blue" href={channel.instagram.url}>{channel.instagram.label}</a>
+      </div>
+      <VideoList videos={instagramVideos} />
+    </div>
+  </section>
   <section class="tv">
     <div class="wrap">
       <h2>{videosTitle}</h2>
-      <VideoList videos={videos} />
+      <VideoList videos={videos.map(youtube)} />
     </div>
   </section>
 </Base>

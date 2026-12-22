@@ -10,7 +10,7 @@
   --gap: clamp(4.5rem, 9vw, 8rem);
 }
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 6.5rem; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: #fff;
@@ -53,8 +53,8 @@ p { text-wrap: pretty; }
 .button-ink:hover { color: var(--ink); }
 
 /* Header */
-.top { background: var(--vest); color: #fff; }
-.top-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; padding-block: 1.1rem; }
+.top { position: sticky; top: 0; z-index: 5; max-height: 100dvh; overflow-y: auto; background: var(--vest); color: #fff; box-shadow: 0 1px 0 #ffffff26; }
+.top-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; padding-block: .8rem; }
 .logo img { width: 9.5rem; }
 .top nav { display: flex; align-items: center; gap: 1.75rem; }
 .top nav a { padding-block: .5rem; text-decoration: none; }
@@ -173,7 +173,7 @@ p { text-wrap: pretty; }
 .checks { display: grid; gap: .75rem; }
 .checks li { position: relative; padding-left: 1.9rem; }
 .checks li::before { content: ''; position: absolute; left: 0; top: .38em; width: 1.05rem; height: 1rem; background: var(--vest); clip-path: polygon(50% 0, 100% 38%, 82% 100%, 18% 100%, 0 38%); }
-.photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; padding-bottom: var(--gap); }
+.photo-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.5rem; padding-bottom: var(--gap); }
 .photo-pair img { width: 100%; border-radius: 1rem; aspect-ratio: 3 / 2; object-fit: cover; }
 
 .ask { padding-block: clamp(3rem, 6vw, 4.5rem); background: var(--marigold); }
@@ -300,9 +300,12 @@ tbody td { font-weight: 700; }
 .wrap.news li:first-child h2 { grid-row: 2; font-size: clamp(1.6rem, 2.8vw, 2.4rem); line-height: 1.12; }
 .wrap.news li:first-child small { grid-row: 3; }
 .videos { padding-block: var(--gap); background: var(--vest); color: #fff; }
-:is(.videos, .tv) .news { margin-top: 2.25rem; }
+:is(.videos, .tv, .reels) .news { margin-top: 2.25rem; }
 .videos-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; }
 .tv { padding-block: var(--gap); }
+.reels { padding-block: var(--gap); background: var(--mist); }
+.news .tall img { aspect-ratio: 4 / 5; }
+.news .tall iframe { aspect-ratio: auto; height: 42rem; background: #fff; }
 .home-videos { margin-top: 4.5rem; }
 .home-videos > h3 { margin-bottom: 1.5rem; font-size: 2rem; }
 .home-videos .plain { display: inline-block; margin-top: 2rem; color: var(--vest); font-weight: 700; }
@@ -328,6 +331,7 @@ tbody td { font-weight: 700; }
 .foot { padding-block: 3.5rem; background: var(--vest-deep); color: #fff; }
 .foot-row { display: grid; grid-template-columns: 1.4fr 1.4fr 1fr .7fr; gap: 2rem; align-items: start; }
 .foot img { width: 11rem; }
+.foot-logo { justify-self: start; }
 .foot address { display: grid; gap: .4rem; font-style: normal; }
 .foot li + li { margin-top: .4rem; }
 .foot a { text-underline-offset: .2em; text-decoration-color: var(--marigold); overflow-wrap: anywhere; }
@@ -341,7 +345,7 @@ tbody td { font-weight: 700; }
 }
 @media (max-width: 48rem) {
   .hero-grid, .needs-head, .needs-list a, .paths-grid, .stories-grid, .about, .help-grid, .help ul, .training, .foot-row,
-  .has-photo .page-head-grid, .topic, .photo-pair, .who-grid, .form-section, .contact, .team, .course-grid, .donate-grid, .join, .join + .join, .wrap.news, .videos .news, .tv .news, .home-videos .news, .catalog .catalog-main { grid-template-columns: 1fr; }
+  .has-photo .page-head-grid, .topic, .who-grid, .form-section, .contact, .team, .course-grid, .donate-grid, .join, .join + .join, .wrap.news, .videos .news, .tv .news, .reels .news, .home-videos .news, .catalog .catalog-main { grid-template-columns: 1fr; }
   .has-photo .page-head-copy { padding-bottom: 0; }
   .catalog { gap: 2.5rem; }
   .catalog a, .catalog a:nth-last-child(-n + 2) { grid-column: 1 / -1; }
