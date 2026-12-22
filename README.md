@@ -29,13 +29,17 @@ npm run build              # output in dist/, deployable to any static host
 
 ## Photo panel
 
-With `npm run dev` running, open `http://localhost:4321/admin/` to see every photo, where it is used, replace it, upload new ones or delete unused ones. It writes to `src/data/` and `public/images/`, so commit and push to publish the changes.
+With `npm run dev` running, open `http://localhost:4321/admin/` to see every photo, where it is used, replace it, add or remove people, dogs, sponsors, news and videos, upload new ones or delete unused ones. It writes to `src/data/` and `public/images/`, so commit and push to publish the changes.
 
 The panel lives in `admin/`, only answers the computer that runs it and is never part of the build. Run its tests with `npm test`.
 
 ## Videos
 
-`src/data/videos.json` lists the videos from the YouTube channel. Every build also reads the channel feed (latest 15 uploads) and adds new videos first, on `/noticias/#videos`. A new upload therefore appears after the next deployment. Use `hidden` to leave a video out and `home` to choose the three on the home page.
+`src/data/videos.json` lists the videos from the YouTube channel. Every build also reads the channel feed (latest 15 uploads) and adds new videos first, on `/noticias/#videos`. A new upload therefore appears after the next deployment. Videos in `instagram` are added by hand or from the photo panel. Use `hidden` to leave a video out and `home` to choose the three on the home page.
+
+## Requirements PDF
+
+`documents/requisitos.html` is the source of `public/documentos/requisitos-perros-de-asistencia.pdf`. After editing it, open it in Chrome and print to PDF (A4, no margins, background graphics on) over that file.
 
 ## Forms
 

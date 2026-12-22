@@ -7,6 +7,7 @@ interface Props { title: string; description: string; preload?: string }
 const { title, description, preload } = Astro.props;
 const { nav, contact, footer } = site;
 const current = (href: string) => (Astro.url.pathname === href ? 'page' : undefined);
+const home = Astro.url.pathname === '/';
 const url = new URL(Astro.url.pathname, Astro.site);
 const logo = '/images/2022/08/mca_bocalan_fdo_osc_1-large.webp';
 ---
@@ -42,7 +43,7 @@ const logo = '/images/2022/08/mca_bocalan_fdo_osc_1-large.webp';
     <main id="contenido"><slot /></main>
     <footer class="foot">
       <div class="wrap foot-row">
-        <img src={logo} width="1024" height="495" alt="Bocalán Argentina" loading="lazy" />
+        <a class="foot-logo" href={home ? '#' : '/'}><img src={logo} width="1024" height="495" alt={home ? 'Bocalán Argentina, volver arriba' : 'Bocalán Argentina, ir al inicio'} loading="lazy" /></a>
         <address>
           <a href={`mailto:${footer.email}`}>{footer.email}</a>
           <span>{footer.place}</span>

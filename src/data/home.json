@@ -1,11 +1,11 @@
 {
   "seo": {
     "title": "Bocalán Argentina | Perros de asistencia y terapias con perros",
-    "description": "Entrenamos y entregamos perros de asistencia para niños con autismo y personas con discapacidad física. También brindamos terapias asistidas con perros en Villa Luro."
+    "description": "Entrenamos y entregamos perros de asistencia para niños con autismo y personas con discapacidad física. También brindamos terapias asistidas con perros en instituciones de salud."
   },
   "hero": {
     "title": "Perros de asistencia para niños con autismo y personas con discapacidad física",
-    "text": "Los entrenamos en Buenos Aires y acompañamos a cada familia. También brindamos terapias asistidas con perros en nuestro consultorio de Villa Luro.",
+    "text": "Los entrenamos en Buenos Aires y acompañamos a cada familia. También brindamos terapias asistidas con perros en espacios de salud públicos y privados.",
     "primary": {
       "label": "Quiero un perro de asistencia",
       "url": "/perros-de-asistencia/"
@@ -32,13 +32,13 @@
       {
         "need": "Tengo una discapacidad física",
         "program": "Perros de asistencia",
-        "note": "El perro colabora en las actividades de la vida diaria.",
+        "note": "Para mayores de 16 años. El perro colabora en las actividades de la vida diaria.",
         "url": "/perros-de-asistencia/"
       },
       {
         "need": "Quiero hacer terapia con perros",
         "program": "Intervenciones asistidas",
-        "note": "Sesiones con profesionales de la salud, en Villa Luro y en instituciones.",
+        "note": "Sesiones con profesionales de la salud, en espacios públicos y privados.",
         "url": "/iaa-intervenciones-asistidas-con-animales/"
       },
       {
@@ -68,7 +68,7 @@
   },
   "paths": {
     "title": "Tres maneras de recibir un perro de asistencia",
-    "text": "En los programas Solidario y Sponsor el perro se entrega en forma gratuita y en comodato.",
+    "text": "En los programas Solidario y Sponsor el perro se entrega en forma gratuita y en comodato. En los tres se abonan la formación final y los materiales.",
     "items": [
       {
         "title": "Programa Solidario",
@@ -78,7 +78,7 @@
       {
         "title": "Programa Sponsor",
         "text": "Tu familia presenta a una empresa, padrinos o donantes que cubren el costo del entrenamiento.",
-        "when": "Para quienes necesitan un perro de inmediato."
+        "when": "Para familias que pueden conseguir empresas o donantes."
       },
       {
         "title": "Familia Partner",

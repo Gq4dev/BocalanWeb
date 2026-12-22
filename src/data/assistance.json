@@ -13,7 +13,7 @@
         "text": "El perro ayuda a mejorar la inserción del niño y su familia en la vida social. Ponemos énfasis en la seguridad vial."
       },
       {
-        "title": "Personas con discapacidad física",
+        "title": "Personas con discapacidad física mayores de 16 años",
         "text": "El perro colabora en las actividades de la vida diaria."
       }
     ],
@@ -21,7 +21,7 @@
     "equality": "Valoramos todas las solicitudes, sin distinción de religión, raza o sexo.",
     "requirements": {
       "label": "Leer los requisitos (PDF)",
-      "url": "https://drive.google.com/file/d/1b_tsQh9HLBnfhe7fwwdiSLH6P3iOMGTs/view"
+      "url": "/documentos/requisitos-perros-de-asistencia.pdf"
     }
   },
   "programs": {
@@ -32,7 +32,7 @@
         "text": "Cada año entregamos perros en forma gratuita a quienes más lo necesitan. El perro se entrega en comodato y queda bajo supervisión de Bocalán.",
         "facts": [
           [
-            "Costo",
+            "Costo del perro",
             "Gratuito"
           ],
           [
@@ -50,12 +50,12 @@
         "text": "La familia busca y presenta a una empresa, padrinos o donantes particulares. Sus donaciones cubren el entrenamiento, y el perro se entrega en comodato.",
         "facts": [
           [
-            "Costo",
+            "Costo del perro",
             "Gratuito para la familia"
           ],
           [
             "Para quién",
-            "Quienes necesitan un perro de inmediato"
+            "Familias que pueden conseguir empresas o donantes"
           ]
         ]
       },
@@ -64,7 +64,7 @@
         "text": "La familia participa en un proyecto conjunto con Bocalán a través de una donación directa, destinada al entrenamiento y la entrega del perro.",
         "facts": [
           [
-            "Costo",
+            "Costo del perro",
             "Donación de la familia"
           ],
           [
@@ -74,7 +74,8 @@
         ]
       }
     ],
-    "button": "Postularme"
+    "button": "Postularme",
+    "text": "El proceso dura más de 6 meses. En los tres programas se abonan el acoplamiento, que es la formación final junto al perro, y los materiales que se entregan. El valor cambia cada año."
   },
   "form": {
     "title": "Quiero un perro de asistencia",
