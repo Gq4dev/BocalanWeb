@@ -24,7 +24,7 @@ const ALT = { key: 'alt', label: 'Descripción de la foto', required: true, long
 const LISTS = [
   { file: 'home.json', path: ['sponsors', 'items'], title: 'Sponsors', add: 'Agregar sponsor', fields: [NAME, URL_FIELD] },
   { file: 'about.json', path: ['team', 'items'], title: 'Equipo profesional', add: 'Agregar persona', fields: [NAME, { key: 'role', label: 'Rol', required: true, long: true }] },
-  { file: 'about.json', path: ['dogs', 'items'], title: 'Staff canino', add: 'Agregar perro', fields: [NAME] },
+  { file: 'about.json', path: ['dogs', 'items'], title: 'Staff canino', add: 'Agregar perro', frame: true, fields: [NAME] },
   { file: 'about.json', path: ['memberships', 'items'], title: 'Membresías', add: 'Agregar membresía', fields: [NAME, TEXT, URL_FIELD] },
   { file: 'about.json', path: ['awards', 'items'], title: 'Reconocimientos', add: 'Agregar reconocimiento', fields: [NAME, TEXT] },
   { file: 'news.json', path: ['articles'], title: 'Notas', add: 'Agregar nota', first: true, fields: [{ key: 'title', label: 'Título', required: true }, { key: 'source', label: 'Medio', required: true }, { key: 'date', label: 'Fecha, por ejemplo: Julio de 2019' }, { ...URL_FIELD, required: true }] },
@@ -175,11 +175,22 @@ export function createLibrary(root) {
     return item;
   }
 
-  async function saveItem({ list: id, index = null, was, values, src }) {
+  /** Where the photo sits inside the badge. */
+  function framed({ x, y, zoom }) {
+    const round = (value) => Math.round(value * 1000) / 1000;
+    if (![x, y, zoom].every(Number.isFinite) || x < -1 || x > 2 || y < -1 || y > 2 || zoom < 0.5 || zoom > 4) throw new UserError('El encuadre de la foto no es válido.');
+    return { x: round(x), y: round(y), zoom: round(zoom) };
+  }
+
+  async function saveItem({ list: id, index = null, was, values, src, focus }) {
     if (!files().includes(src)) throw new UserError('Elegí una foto de la galería.');
     const sizes = await dimensions([src]);
     editList(id, index, was, (items, list) => {
       const item = { ...checked(list, values, index === null ? {} : items[index]), src };
+      if (list.frame) {
+        if (focus) item.focus = framed(focus);
+        else if (src !== items[index]?.src) delete item.focus;
+      }
       write(sizesFile, sizes);
       if (index !== null) items[index] = item;
       else if (list.first) items.unshift(item);

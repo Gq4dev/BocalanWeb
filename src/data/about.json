@@ -55,31 +55,57 @@
     "items": [
       {
         "name": "Isidora",
-        "src": "/images/2022/08/descarga-14-medium.webp"
+        "src": "/images/2022/08/descarga-14-medium.webp",
+        "focus": {
+          "x": 0.42,
+          "y": 0.42,
+          "zoom": 0.94
+        }
       },
       {
         "name": "Benjamina",
-        "src": "/images/2022/08/descarga-13-medium.webp"
-      },
-      {
-        "name": "Osita",
-        "src": "/images/2022/08/descarga-11-medium.webp"
+        "src": "/images/2022/08/descarga-13-medium.webp",
+        "focus": {
+          "x": 0.46,
+          "y": 0.4,
+          "zoom": 0.94
+        }
       },
       {
         "name": "Torino",
-        "src": "/images/2022/08/descarga-10-medium.webp"
+        "src": "/images/2022/08/descarga-10-medium.webp",
+        "focus": {
+          "x": 0.42,
+          "y": 0.4,
+          "zoom": 0.94
+        }
       },
       {
         "name": "Aretha",
-        "src": "/images/2022/08/descarga-12-medium.webp"
-      },
-      {
-        "name": "Gaita",
-        "src": "/images/2022/08/descarga-9-medium.webp"
+        "src": "/images/2022/08/descarga-12-medium.webp",
+        "focus": {
+          "x": 0.5,
+          "y": 0.38,
+          "zoom": 0.94
+        }
       },
       {
         "name": "Pompeii",
-        "src": "/images/2022/08/descarga-8-medium.webp"
+        "src": "/images/2022/08/descarga-8-medium.webp",
+        "focus": {
+          "x": 0.54,
+          "y": 0.4,
+          "zoom": 0.94
+        }
+      },
+      {
+        "name": "Selma",
+        "src": "/images/fotos/whatsapp-image-2026-12-22-at-20-14-23.webp",
+        "focus": {
+          "x": 0.42,
+          "y": 0.29,
+          "zoom": 1.02
+        }
       }
     ]
   },

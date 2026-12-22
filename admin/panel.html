@@ -59,6 +59,10 @@ dialog::backdrop { background: #1f3357b3; }
 .pick-foot { display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: end; border-top: 1px solid var(--line); background: var(--mist); }
 .pick-foot label span { display: block; margin-bottom: .3rem; font-weight: 700; }
 .pick-foot small { display: block; font-weight: 400; color: var(--muted); }
+#frame { display: grid; grid-template-columns: 11rem 1fr; gap: .4rem 1.25rem; align-items: center; margin-top: 1rem; }
+#frame[hidden] { display: none; }
+#frame svg { width: 11rem; cursor: grab; touch-action: none; grid-row: span 2; }
+#frame input { width: min(100%, 18rem); display: block; accent-color: var(--vest); }
 #toast { position: fixed; left: 50%; bottom: 1.5rem; translate: -50%; padding: .8rem 1.25rem; border-radius: .6rem; background: var(--ink); color: #fff; }
 #toast:empty { display: none; }
 #toast.bad { background: #a3261b; }
@@ -84,17 +88,25 @@ dialog::backdrop { background: #1f3357b3; }
     </div>
     <div class="pick-body"><div class="filters"><input type="search" placeholder="Buscar por nombre o sección" aria-label="Buscar foto" id="pick-search" /></div><ul class="grid"></ul></div>
     <div class="pick-foot">
-      <div id="fields"></div>
+      <div>
+        <div id="fields"></div>
+        <div id="frame" hidden>
+          <svg viewBox="0 0 1000 950" tabindex="0" role="application" aria-label="Encuadre de la foto. Usá las flechas para moverla."></svg>
+          <p><strong>Encuadre</strong><br />Arrastrá la foto hasta que la cara quede centrada. También podés usar las flechas del teclado.</p>
+          <label><span>Acercar</span><input type="range" id="zoom" min="0.7" max="3" step="0.02" /></label>
+        </div>
+      </div>
       <button type="button" class="btn" id="save">Guardar</button>
     </div>
   </form>
 </dialog>
 <div id="toast" role="status"></div>
 <script type="module">
+import { badge, CENTER, move as moveFrame } from '/src/badge.ts';
 const $ = (selector, from = document) => from.querySelector(selector);
 const el = (tag, props = {}, ...children) => { const node = Object.assign(document.createElement(tag), props); node.append(...children.filter((child) => child != null)); return node; };
 const main = $('main'), dialog = $('dialog'), toast = $('#toast');
-let data, view = 'pages', page, slot, chosen, query = '', unused = false, timer;
+let data, view = 'pages', page, slot, chosen, query = '', unused = false, timer, focus;
 
 const say = (text, bad) => { toast.textContent = text; toast.className = bad ? 'bad' : ''; clearTimeout(timer); timer = setTimeout(() => (toast.textContent = ''), bad ? 8000 : 4000); };
 const api = async (method, url, body) => {
@@ -141,7 +153,7 @@ function pagesView() {
   };
   const single = slots.filter((item) => !item.list);
   const lists = data.lists.filter((list) => list.page === page).flatMap((list) => [
-    el('div', { className: 'list-head' }, el('h2', { textContent: list.title }), el('button', { type: 'button', className: 'btn yellow', textContent: list.add, onclick: () => open({ list: list.id, page: list.page, label: list.add, fields: list.fields, values: {}, src: null, index: null }) })),
+    el('div', { className: 'list-head' }, el('h2', { textContent: list.title }), el('button', { type: 'button', className: 'btn yellow', textContent: list.add, onclick: () => open({ list: list.id, page: list.page, label: list.add, fields: list.fields, frame: list.frame, values: {}, src: null, index: null }) })),
     el('ul', { className: 'grid' }, ...slots.filter((item) => item.list === list.id).map(card)),
   ]);
   return [nav, el('div', { className: 'view' }, el('div', { className: 'view-head' }, el('h2', { textContent: page }), el('a', { href: slots[0].url, target: '_blank', textContent: 'Ver la página' })), single.length ? el('ul', { className: 'grid' }, ...single.map(card)) : null, ...lists)];
@@ -176,10 +188,30 @@ function open(item) {
   $('#fields').replaceChildren(...item.fields.map((field) => el('label', {}, el('span', { textContent: field.label + (field.required ? ' *' : '') }),
     el(field.long ? 'textarea' : 'input', { name: field.key, value: item.values[field.key] ?? '', ...(field.long ? { rows: 2 } : { type: field.type ?? 'text' }) }),
     field.help ? el('small', { textContent: field.help }) : null)));
+  setFrame(item.values.focus);
   $('#pick-search').value = '';
   picks(); dialog.showModal();
   $('.pick-body').scrollTop = 0;
 }
+const framable = () => slot.frame ?? (slot.list && listOf(slot.list).frame);
+/** Tall photos start a bit higher, where the face usually is. */
+function setFrame(saved) {
+  const photo = chosen && info(chosen);
+  focus = saved ?? { ...CENTER, y: photo && photo.height > photo.width ? 0.35 : 0.5 };
+  drawFrame();
+}
+function drawFrame() {
+  const photo = chosen && info(chosen);
+  $('#frame').hidden = !framable() || !photo;
+  if ($('#frame').hidden) return;
+  $('#frame svg').innerHTML = badge(chosen, photo, focus);
+  $('#zoom').value = focus.zoom;
+}
+const nudge = (dx, dy) => { focus = moveFrame(info(chosen), focus, dx, dy); drawFrame(); };
+$('#frame svg').onpointerdown = (event) => { event.preventDefault(); event.currentTarget.setPointerCapture(event.pointerId); event.currentTarget.focus(); };
+$('#frame svg').onpointermove = (event) => { if (event.buttons) { const unit = 1000 / event.currentTarget.clientWidth; nudge(event.movementX * unit, event.movementY * unit); } };
+$('#frame svg').onkeydown = (event) => { const step = { ArrowLeft: [-20, 0], ArrowRight: [20, 0], ArrowUp: [0, -20], ArrowDown: [0, 20] }[event.key]; if (step) { event.preventDefault(); nudge(...step); } };
+$('#zoom').oninput = () => { focus = { ...focus, zoom: Number($('#zoom').value) }; nudge(0, 0); };
 const input = (key) => $(`#fields [name="${key}"]`);
 /** A description written for the previous photo does not fit a new one. */
 const suggestAlt = (src) => { if (input('alt') && input('alt').value === (slot.values.alt ?? '')) input('alt').value = data.slots.find((item) => item.src === src && item.alt)?.alt ?? ''; };
@@ -188,7 +220,7 @@ function picks() {
   $('.pick .grid').replaceChildren(...photos.map((photo) => {
     const button = el('button', { type: 'button', ariaPressed: String(photo.src === chosen), onclick: () => {
       if (chosen !== photo.src) suggestAlt(photo.src);
-      chosen = photo.src;
+      if (chosen !== photo.src) { chosen = photo.src; setFrame(photo.src === slot.src ? slot.values.focus : undefined); }
       document.querySelectorAll('.pick .grid button').forEach((other) => (other.ariaPressed = String(other === button)));
     } }, image(photo.src), el('small', { textContent: `${photo.src === slot.src ? 'Actual: ' : ''}${name(photo.src)} (${photo.width} px)` }));
     return el('li', {}, button);
@@ -197,7 +229,7 @@ function picks() {
 $('#save').onclick = () => run(async () => {
   if (!chosen) throw new Error('Elegí una foto.');
   const values = Object.fromEntries(slot.fields.map((field) => [field.key, input(field.key).value]));
-  if (slot.list) await api('PUT', 'items/', JSON.stringify({ list: slot.list, index: slot.index, was: slot.values, values, src: chosen }));
+  if (slot.list) await api('PUT', 'items/', JSON.stringify({ list: slot.list, index: slot.index, was: slot.values, values, src: chosen, ...(framable() ? { focus } : {}) }));
   else await api('PUT', 'slots/', JSON.stringify({ file: slot.file, path: slot.path, src: chosen, alt: values.alt }));
   await load(); dialog.close(); render(); say('Guardado. Ya se ve en tu sitio local.');
 });
@@ -210,7 +242,7 @@ $('#files').onchange = () => run(async () => {
   let last;
   try {
     for (const [i, file] of files.entries()) { say(`Subiendo ${i + 1} de ${files.length}…`); last = (await api('POST', `photos/?name=${encodeURIComponent(file.name)}`, file)).src; }
-  } finally { await load(); if (dialog.open) { $('#pick-search').value = ''; if (last) { suggestAlt(last); chosen = last; } picks(); } else { view = 'library'; render(); } }
+  } finally { await load(); if (dialog.open) { $('#pick-search').value = ''; if (last) { suggestAlt(last); chosen = last; setFrame(); } picks(); } else { view = 'library'; render(); } }
   say(files.length === 1 ? 'Foto subida.' : `${files.length} fotos subidas.`);
 });
 document.querySelectorAll('[data-view]').forEach((tab) => (tab.onclick = () => { view = tab.dataset.view; render(); }));

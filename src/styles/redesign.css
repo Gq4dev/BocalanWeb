@@ -248,8 +248,8 @@ form .button:disabled { opacity: .6; cursor: wait; }
 .team img { width: 8.5rem; height: 8.5rem; border-radius: 1rem; object-fit: cover; object-position: 50% 25%; }
 .team p { margin-top: .4rem; }
 .dogs { padding-block: var(--gap); background: var(--vest); color: #fff; }
-.dogs ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem 1.75rem; margin-top: 2.75rem; }
-.dogs li { width: 13rem; text-align: center; font-size: 1.25rem; }
+.dogs ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 2.5rem 1.75rem; max-width: calc(var(--per-row) * 15.75rem); margin: 2.75rem auto 0; }
+.dogs li { width: 14rem; max-width: calc((100% - (var(--per-row) - 1) * 1.75rem) / var(--per-row)); text-align: center; font-size: 1.25rem; }
 .dogs strong { display: block; margin-top: .5rem; }
 .logos { margin-top: 1.5rem; }
 .logos li { display: grid; grid-template-columns: 9rem 1fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-block: 1.5rem; border-top: 1px solid var(--line); }
@@ -360,7 +360,7 @@ tbody td { font-weight: 700; }
   .join img { max-height: 26rem; }
   .team li { grid-template-columns: 6.5rem 1fr; }
   .team img { width: 6.5rem; height: 6.5rem; }
-  .dogs li { width: 8.6rem; }
+  .dogs li { width: 8.6rem; max-width: none; }
   .logos li { grid-template-columns: 1fr; gap: .75rem; }
   .logos img { object-position: left; }
   .wrap.news li:first-child a { display: block; }

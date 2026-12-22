@@ -5,6 +5,10 @@ import Badge from '../components/Badge.astro';
 import Logos from '../components/Logos.astro';
 import data from '../data/about.json';
 import { size } from '../images';
+import type { Focus } from '../badge';
+interface Dog { name: string; src: string; focus?: Focus }
+// Rows of four, or five when four would leave one dog alone in the last row.
+const perRow = data.dogs.items.length % 4 === 1 ? 5 : 4;
 const { title, intro, image, story, team, dogs, certification, memberships, awards } = data;
 ---
 <Base title={`${title} | Bocalán Argentina`} description={intro} preload={image.src}>
@@ -36,7 +40,7 @@ const { title, intro, image, story, team, dogs, certification, memberships, awar
     <div class="wrap">
       <h2>{dogs.title}</h2>
       <p class="lead">{dogs.text}</p>
-      <ul>{dogs.items.map((dog) => <li><Badge src={dog.src} alt={`Foto de ${dog.name}`} /><strong>{dog.name}</strong></li>)}</ul>
+      <ul style={`--per-row: ${perRow}`}>{(dogs.items as Dog[]).map((dog) => <li><Badge src={dog.src} focus={dog.focus} alt={`Foto de ${dog.name}`} /><strong>{dog.name}</strong></li>)}</ul>
     </div>
   </section>
   <section class="wrap section" id="membresia">

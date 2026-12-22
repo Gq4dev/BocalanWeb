@@ -95,6 +95,21 @@ test('new articles go first and need a web link', async () => {
   assert.deepEqual(json('news.json').articles.map((a) => a.title), ['Nueva', 'Vieja']);
 });
 
+test('a dog keeps its framing until the photo changes', async () => {
+  fs.writeFileSync(path.join(root, 'src/data/about.json'), JSON.stringify({ dogs: { items: [{ name: 'Uno', src: '/images/b.webp' }] } }));
+  const dog = () => json('about.json').dogs.items[0];
+  const save = (change) => library.saveItem({ list: 'about.json:dogs.items', index: 0, was: dog(), values: { name: 'Uno' }, src: '/images/b.webp', ...change });
+  await save({ focus: { x: 0.41234, y: 0.2, zoom: 1.1 } });
+  assert.deepEqual(dog().focus, { x: 0.412, y: 0.2, zoom: 1.1 });
+  await save({ values: { name: 'Dos' } });
+  assert.equal(dog().focus.x, 0.412);
+  await assert.rejects(save({ focus: { x: 'a', y: 0, zoom: 1 } }), /encuadre/);
+  const other = json('image-sizes.json');
+  await save({ src: await library.add('otra.png', fs.readFileSync(path.join(root, 'public/images/b.webp'))) });
+  assert.equal(dog().focus, undefined);
+  assert.ok(Object.keys(json('image-sizes.json')).length > Object.keys(other).length);
+});
+
 test('Instagram videos need an Instagram link', async () => {
   fs.writeFileSync(path.join(root, 'src/data/videos.json'), JSON.stringify({ instagram: { items: [] } }));
   const item = { list: 'videos.json:instagram.items', src: '/images/b.webp' };
