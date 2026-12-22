@@ -27,6 +27,16 @@ npm run build              # output in dist/, deployable to any static host
 
 `/prensa/` redirects to `/noticias/`.
 
+## Photo panel
+
+With `npm run dev` running, open `http://localhost:4321/admin/` to see every photo, where it is used, replace it, upload new ones or delete unused ones. It writes to `src/data/` and `public/images/`, so commit and push to publish the changes.
+
+The panel lives in `admin/`, only answers the computer that runs it and is never part of the build. Run its tests with `npm test`.
+
+## Videos
+
+`src/data/videos.json` lists the videos from the YouTube channel. Every build also reads the channel feed (latest 15 uploads) and adds new videos first, on `/noticias/#videos`. A new upload therefore appears after the next deployment. Use `hidden` to leave a video out and `home` to choose the three on the home page.
+
 ## Forms
 
 Set `PUBLIC_FORM_ENDPOINT` in `.env` to receive forms through a service. Without it, forms open the visitor's email client with the message already written.

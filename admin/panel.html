@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fotos | Panel de Bocalán</title>
+<link rel="icon" href="/favicon.png" />
+<style>
+:root { --vest: #2f4b7c; --deep: #1f3357; --marigold: #fdc423; --ink: #1c1410; --mist: #e8edf4; --line: #c9d2df; --muted: #4d4a55; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: #fff; font: 1rem/1.5 Verdana, 'Segoe UI', sans-serif; }
+h1, h2, h3, p { margin: 0; line-height: 1.25; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--marigold); outline-offset: 2px; box-shadow: 0 0 0 2px var(--ink); }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; padding: 1rem 1.5rem; background: var(--vest); color: #fff; }
+header h1 { font-size: 1.25rem; }
+.tabs { display: flex; gap: .5rem; margin-right: auto; }
+.tabs button { padding: .5rem 1rem; border: 2px solid transparent; border-radius: .5rem; background: none; color: #fff; }
+.tabs [aria-pressed='true'] { border-color: var(--marigold); font-weight: 700; }
+.btn { display: inline-block; padding: .55rem 1rem; border: 2px solid var(--vest); border-radius: .5rem; background: var(--vest); color: #fff; font-weight: 700; }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn.light { background: #fff; color: var(--vest); }
+.btn.yellow { background: var(--marigold); border-color: var(--marigold); color: var(--ink); }
+.btn.danger { background: #fff; border-color: #a3261b; color: #a3261b; }
+main { display: grid; grid-template-columns: 16rem 1fr; min-height: calc(100vh - 5rem); }
+main.library { grid-template-columns: 1fr; }
+nav { padding: 1.25rem .75rem; background: var(--mist); }
+nav button { display: flex; justify-content: space-between; gap: .5rem; width: 100%; padding: .6rem .75rem; border: 0; border-radius: .5rem; background: none; text-align: left; }
+nav button:hover { background: #fff; }
+nav [aria-current] { background: var(--vest) !important; color: #fff; font-weight: 700; }
+.view { padding: 1.75rem; min-width: 0; }
+.view-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.view-head a { color: var(--vest); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1.75rem 1.25rem; padding: 0; margin: 0; list-style: none; }
+.photo { width: 100%; aspect-ratio: 4 / 3; border-radius: .6rem; background: var(--mist); object-fit: contain; display: block; }
+.grid h3 { margin-top: .7rem; font-size: 1rem; }
+.grid p { margin-top: .25rem; color: var(--muted); font-size: .9rem; overflow-wrap: anywhere; }
+.grid .btn { margin-top: .7rem; padding: .4rem .8rem; }
+.warn { color: #8a4b00 !important; font-weight: 700; }
+.filters { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-bottom: 1.25rem; }
+input[type='search'], textarea { width: 100%; padding: .6rem .75rem; border: 1px solid #6d7690; border-radius: .5rem; }
+.filters input[type='search'] { width: 18rem; max-width: 100%; }
+.filters label { display: flex; gap: .4rem; align-items: center; }
+dialog { width: min(70rem, calc(100vw - 2rem)); height: calc(100vh - 3rem); padding: 0; border: 0; border-radius: 1rem; }
+dialog::backdrop { background: #1f3357b3; }
+.pick { display: grid; grid-template-rows: auto 1fr auto; height: 100%; }
+.pick > * { padding: 1.1rem 1.5rem; }
+.pick-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; border-bottom: 1px solid var(--line); }
+.pick-body { overflow: auto; }
+.pick .grid { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: 1rem; }
+.pick .grid button { width: 100%; padding: .35rem; border: 3px solid transparent; border-radius: .8rem; background: none; text-align: left; }
+.pick .grid [aria-pressed='true'] { border-color: var(--marigold); background: #fff6d9; }
+.pick .grid small { display: block; margin-top: .3rem; color: var(--muted); overflow-wrap: anywhere; }
+.pick-foot { display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: end; border-top: 1px solid var(--line); background: var(--mist); }
+.pick-foot label span { display: block; margin-bottom: .3rem; font-weight: 700; }
+.pick-foot small { display: block; font-weight: 400; color: var(--muted); }
+#toast { position: fixed; left: 50%; bottom: 1.5rem; translate: -50%; padding: .8rem 1.25rem; border-radius: .6rem; background: var(--ink); color: #fff; }
+#toast:empty { display: none; }
+#toast.bad { background: #a3261b; }
+@media (max-width: 48rem) { main { grid-template-columns: 1fr; } .pick-foot { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Fotos de la web</h1>
+  <div class="tabs">
+    <button type="button" data-view="pages">Por sección</button>
+    <button type="button" data-view="library">Todas las fotos</button>
+  </div>
+  <button type="button" class="btn yellow" id="upload">Subir fotos</button>
+  <input type="file" id="files" accept="image/jpeg,image/png,image/webp,image/avif" multiple hidden />
+</header>
+<main></main>
+<dialog aria-labelledby="pick-title">
+  <form class="pick" method="dialog">
+    <div class="pick-head">
+      <h2 id="pick-title"></h2>
+      <div><button type="button" class="btn light" id="pick-upload">Subir otra</button> <button type="button" class="btn light" id="pick-close">Cancelar</button></div>
+    </div>
+    <div class="pick-body"><div class="filters"><input type="search" placeholder="Buscar por nombre o sección" aria-label="Buscar foto" id="pick-search" /></div><ul class="grid"></ul></div>
+    <div class="pick-foot">
+      <label id="alt-field"><span>Descripción de la foto</span><textarea rows="2" id="alt"></textarea><small>La leen las personas ciegas con su lector de pantalla. Contá qué se ve.</small></label>
+      <button type="button" class="btn" id="save">Guardar</button>
+    </div>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+<script type="module">
+const $ = (selector, from = document) => from.querySelector(selector);
+const el = (tag, props = {}, ...children) => { const node = Object.assign(document.createElement(tag), props); node.append(...children.filter((child) => child != null)); return node; };
+const main = $('main'), dialog = $('dialog'), toast = $('#toast');
+let data, view = 'pages', page, slot, chosen, query = '', unused = false, timer;
+
+const say = (text, bad) => { toast.textContent = text; toast.className = bad ? 'bad' : ''; clearTimeout(timer); timer = setTimeout(() => (toast.textContent = ''), bad ? 8000 : 4000); };
+const api = async (method, url, body) => {
+  const response = await fetch(`/admin/api/${url}`, { method, body, headers: { 'x-admin': '1' } });
+  const result = await response.json();
+  if (!response.ok) throw new Error(result.error);
+  return result;
+};
+const run = async (task) => { try { await task(); } catch (error) { say(error.message || 'No hay conexión con el sitio. ¿Está corriendo npm run dev?', true); } };
+const load = async () => { data = await api('GET', 'photos/'); page ??= data.slots[0].page; };
+const name = (src) => src.split('/').pop();
+const info = (src) => data.photos.find((photo) => photo.src === src);
+const weight = (bytes) => (bytes > 1e6 ? `${(bytes / 1e6).toFixed(1)} MB` : `${Math.round(bytes / 1e3)} KB`);
+const image = (src) => el('img', { className: 'photo', src, alt: '', loading: 'lazy' });
+const matches = (photo, text) => `${photo.src} ${photo.uses.join(' ')}`.toLowerCase().includes(text.toLowerCase());
+
+function render() {
+  document.querySelectorAll('[data-view]').forEach((tab) => tab.setAttribute('aria-pressed', tab.dataset.view === view));
+  main.className = view;
+  main.replaceChildren(...(view === 'pages' ? pagesView() : [libraryView()]));
+}
+function pagesView() {
+  const pages = [...new Set(data.slots.map((item) => item.page))];
+  const slots = data.slots.filter((item) => item.page === page);
+  const nav = el('nav', { ariaLabel: 'Secciones' }, ...pages.map((title) => {
+    const button = el('button', { type: 'button', onclick: () => { page = title; render(); } }, el('span', { textContent: title }), el('span', { textContent: data.slots.filter((item) => item.page === title).length }));
+    if (title === page) button.setAttribute('aria-current', 'page');
+    return button;
+  }));
+  const cards = slots.map((item) => {
+    const photo = info(item.src);
+    return el('li', {}, image(item.src), el('h3', { textContent: item.label }),
+      item.alt === null ? null : el('p', { textContent: item.alt }),
+      !photo ? el('p', { className: 'warn', textContent: 'Falta el archivo de esta foto' }) : item.alt !== null && photo.width < 700 && !/logo/i.test(item.label) ? el('p', { className: 'warn', textContent: `Es chica (${photo.width} px): puede verse borrosa` }) : null,
+      el('button', { type: 'button', className: 'btn', textContent: 'Cambiar', ariaLabel: `Cambiar ${item.label}`, onclick: () => open(item) }));
+  });
+  return [nav, el('div', { className: 'view' }, el('div', { className: 'view-head' }, el('h2', { textContent: page }), el('a', { href: slots[0].url, target: '_blank', textContent: 'Ver la página' })), el('ul', { className: 'grid' }, ...cards))];
+}
+function libraryView() {
+  const list = el('ul', { className: 'grid' });
+  const count = el('span');
+  const fill = () => {
+    const photos = data.photos.filter((photo) => matches(photo, query) && (!unused || !photo.uses.length)).sort((a, b) => b.added - a.added);
+    count.textContent = `${photos.length} fotos`;
+    list.replaceChildren(...photos.map((photo) => el('li', {}, image(photo.src), el('h3', { textContent: name(photo.src) }),
+      el('p', { textContent: `${photo.width} × ${photo.height}, ${weight(photo.bytes)}` }),
+      el('p', { textContent: photo.uses.length ? `Se usa en: ${photo.uses.join('; ')}` : 'No se usa en ninguna sección' }),
+      photo.uses.length ? null : el('button', { type: 'button', className: 'btn danger', textContent: 'Borrar', ariaLabel: `Borrar ${name(photo.src)}`, onclick: () => remove(photo) }))));
+  };
+  const search = el('input', { type: 'search', placeholder: 'Buscar por nombre o sección', ariaLabel: 'Buscar foto', value: query, oninput: () => { query = search.value; fill(); } });
+  const check = el('input', { type: 'checkbox', checked: unused, onchange: () => { unused = check.checked; fill(); } });
+  fill();
+  return el('div', { className: 'view' }, el('div', { className: 'filters' }, search, el('label', {}, check, 'Solo las que no se usan'), count), list);
+}
+const remove = (photo) => confirm(`¿Borrar ${name(photo.src)}? Se elimina el archivo.`) && run(async () => {
+  await api('DELETE', `photos/?src=${encodeURIComponent(photo.src)}`); await load(); render(); say('Foto borrada.');
+});
+
+function open(item) {
+  slot = item; chosen = item.src;
+  $('#pick-title').textContent = `${item.page}: ${item.label}`;
+  $('#alt-field').hidden = item.alt === null;
+  $('#alt').value = item.alt ?? '';
+  $('#pick-search').value = '';
+  picks(); dialog.showModal();
+  $('.pick-body').scrollTop = 0;
+}
+function picks() {
+  const photos = data.photos.filter((photo) => matches(photo, $('#pick-search').value)).sort((a, b) => (b.src === slot.src) - (a.src === slot.src) || b.added - a.added);
+  $('.pick .grid').replaceChildren(...photos.map((photo) => {
+    const button = el('button', { type: 'button', ariaPressed: String(photo.src === chosen), onclick: () => {
+      if (chosen !== photo.src && $('#alt').value === slot.alt) $('#alt').value = data.slots.find((item) => item.src === photo.src && item.alt)?.alt ?? '';
+      chosen = photo.src;
+      document.querySelectorAll('.pick .grid button').forEach((other) => (other.ariaPressed = String(other === button)));
+    } }, image(photo.src), el('small', { textContent: `${photo.src === slot.src ? 'Actual: ' : ''}${name(photo.src)} (${photo.width} px)` }));
+    return el('li', {}, button);
+  }));
+}
+$('#save').onclick = () => run(async () => {
+  await api('PUT', 'slots/', JSON.stringify({ file: slot.file, path: slot.path, src: chosen, alt: slot.alt === null ? undefined : $('#alt').value }));
+  await load(); dialog.close(); render(); say('Guardado. Ya se ve en tu sitio local.');
+});
+$('#pick-search').oninput = picks;
+$('#pick-close').onclick = () => dialog.close();
+$('.pick').onsubmit = (event) => event.preventDefault();
+$('#upload').onclick = $('#pick-upload').onclick = () => $('#files').click();
+$('#files').onchange = () => run(async () => {
+  const files = [...$('#files').files]; $('#files').value = '';
+  let last;
+  try {
+    for (const [i, file] of files.entries()) { say(`Subiendo ${i + 1} de ${files.length}…`); last = (await api('POST', `photos/?name=${encodeURIComponent(file.name)}`, file)).src; }
+  } finally { await load(); if (dialog.open) { $('#pick-search').value = ''; if (last) { chosen = last; if ($('#alt').value === slot.alt) $('#alt').value = ''; } picks(); } else { view = 'library'; render(); } }
+  say(files.length === 1 ? 'Foto subida.' : `${files.length} fotos subidas.`);
+});
+document.querySelectorAll('[data-view]').forEach((tab) => (tab.onclick = () => { view = tab.dataset.view; render(); }));
+run(async () => { await load(); render(); });
+</script>
+</body>
+</html>
