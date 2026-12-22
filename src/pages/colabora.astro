@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import data from '../data/collaborate.json';
+import { size } from '../images';
+const { title, intro, image, donate, family, volunteers, companies } = data;
+---
+<Base title={`${title} | Bocalán Argentina`} description={intro} preload={image.src}>
+  <PageHead title={title} text={intro} image={image}>
+    <nav class="jump" aria-label="En esta página">
+      {[donate, family, volunteers, companies].map((item) => <a href={`#${item.id}`}>{item.title}</a>)}
+    </nav>
+  </PageHead>
+  <section class="donate" id={donate.id}>
+    <div class="wrap donate-grid">
+      <div>
+        <h2>{donate.title}</h2>
+        <p class="lead">{donate.text}</p>
+      </div>
+      <div>
+        <ul class="checks">{donate.list.map((text) => <li>{text}</li>)}</ul>
+        <a class="button button-ink" href={donate.action.url}>{donate.action.label}</a>
+      </div>
+    </div>
+  </section>
+  {[family, volunteers].map((item) => (
+    <section class="wrap join" id={item.id}>
+      <img src={item.image.src} {...size(item.image.src)} alt={item.image.alt} loading="lazy" />
+      <div>
+        <h2>{item.title}</h2>
+        <p class="lead">{item.text}</p>
+        <h3>{item.listTitle}</h3>
+        <ul class="checks">{item.list.map((text) => <li>{text}</li>)}</ul>
+        <a class="button button-blue" href={item.action.url}>{item.action.label}</a>
+      </div>
+    </section>
+  ))}
+  <section class="tint" id={companies.id}>
+    <div class="wrap">
+      <h2>{companies.title}</h2>
+      <p class="lead">{companies.text}</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Niveles para empresas">
+        <table>
+          <thead><tr><td></td>{companies.levels.map(([name]) => <th scope="col">{name}</th>)}</tr></thead>
+          <tbody>
+            {companies.benefits.map((benefit, i) => (
+              <tr><th scope="row">{benefit}</th>{companies.levels.map(([, count]) => <td>{i < Number(count) ? 'Sí' : <span class="no">No</span>}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <a class="button button-blue" href={companies.action.url}>{companies.action.label}</a>
+    </div>
+  </section>
+</Base>

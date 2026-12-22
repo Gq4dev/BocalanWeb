@@ -1,0 +1,15 @@
+---
+import { size } from '../images';
+interface Props { title: string; text: string; image?: { src: string; alt: string } }
+const { title, text, image } = Astro.props;
+---
+<section class:list={['page-head', { 'has-photo': image }]}>
+  <div class="wrap page-head-grid">
+    <div class="page-head-copy">
+      <h1>{title}</h1>
+      <p>{text}</p>
+      <slot />
+    </div>
+    {image && <img src={image.src} {...size(image.src)} alt={image.alt} fetchpriority="high" />}
+  </div>
+</section>

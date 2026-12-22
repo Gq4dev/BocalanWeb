@@ -1,0 +1,133 @@
+---
+import Base from '../layouts/Base.astro';
+import Badge from '../components/Badge.astro';
+import home from '../data/home.json';
+import { size } from '../images';
+
+const { seo, hero, needs, paths, stories, about, help, training, sponsors } = home;
+---
+<Base title={seo.title} description={seo.description} preload={hero.image.src}>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>{hero.title}</h1>
+        <p>{hero.text}</p>
+        <div class="actions">
+          <a class="button" href={hero.primary.url}>{hero.primary.label}</a>
+          <a class="button button-line" href={hero.secondary.url}>{hero.secondary.label}</a>
+        </div>
+      </div>
+      <Badge src={hero.image.src} alt={hero.image.alt} />
+    </div>
+  </section>
+
+  <section class="needs wrap">
+    <div class="needs-head">
+      <h2>{needs.title}</h2>
+      <p>{needs.text}</p>
+    </div>
+    <ul class="needs-list">
+      {needs.items.map((item) => (
+        <li>
+          <a href={item.url}>
+            <strong>{item.need}</strong>
+            <span class="needs-detail"><b>{item.program}</b>{item.note}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="needs-extra">{needs.extra.text} <a href={needs.extra.url}>{needs.extra.label}</a></p>
+  </section>
+
+  <section class="paths">
+    <div class="wrap">
+      <h2>{paths.title}</h2>
+      <p class="lead">{paths.text}</p>
+      <div class="paths-grid">
+        {paths.items.map((item) => (
+          <article>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+            <p class="when">{item.when}</p>
+          </article>
+        ))}
+      </div>
+      <div class="paths-end">
+        <p>{paths.rule}</p>
+        <a class="button button-blue" href={paths.action.url}>{paths.action.label}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stories wrap">
+    <h2>{stories.title}</h2>
+    <div class="stories-grid">
+      <a class="story-main" href={stories.main.url}>
+        <img src={stories.main.image.src} {...size(stories.main.image.src)} alt={stories.main.image.alt} loading="lazy" />
+        <h3>{stories.main.title}</h3>
+        <p>{stories.main.text}</p>
+        <small>{stories.main.source}</small>
+      </a>
+      <div class="story-more">
+        {stories.more.map((item) => (
+          <a href={item.url}>
+            <h3>{item.title}</h3>
+            <small>{item.source}</small>
+          </a>
+        ))}
+        <a class="plain" href={stories.all.url}>{stories.all.label}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <img class="about-photo" src={about.image.src} {...size(about.image.src)} alt={about.image.alt} loading="lazy" />
+    <div class="about-copy">
+      <h2>{about.title}</h2>
+      <p>{about.text}</p>
+      <div class="adi">
+        <img src={about.logo.src} {...size(about.logo.src)} alt={about.logo.alt} loading="lazy" />
+        <p>{about.accreditation}</p>
+      </div>
+      <a class="button" href={about.action.url}>{about.action.label}</a>
+    </div>
+  </section>
+
+  <section class="help">
+    <div class="wrap help-grid">
+      <div>
+        <h2>{help.title}</h2>
+        <p class="lead">{help.text}</p>
+        <a class="button button-ink" href={help.donate.url}>{help.donate.label}</a>
+      </div>
+      <img src={help.image.src} {...size(help.image.src)} alt={help.image.alt} loading="lazy" />
+      <ul>
+        {help.items.map((item) => (
+          <li><a href={item.url}><strong>{item.title}</strong>{item.text}</a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="training wrap">
+    <div>
+      <h2>{training.title}</h2>
+      <p>{training.text}</p>
+    </div>
+    <ul>
+      {training.items.map((item) => (
+        <li><a href={item.url}><strong>{item.title}</strong><span>{item.when}</span></a></li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="sponsors wrap">
+    <h2>{sponsors.title}</h2>
+    <ul>
+      {sponsors.items.map((item) => {
+        const logo = <img src={item.src} {...size(item.src)} alt={item.name} loading="lazy" />;
+        return <li>{item.url ? <a href={item.url}>{logo}</a> : logo}</li>;
+      })}
+    </ul>
+  </section>
+</Base>

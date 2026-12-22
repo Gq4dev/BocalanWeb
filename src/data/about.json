@@ -1,0 +1,151 @@
+{
+  "title": "Nosotros",
+  "intro": "Somos una asociación civil sin fines de lucro. Promovemos la inclusión y la autonomía de las personas con discapacidad a través de los perros.",
+  "image": {
+    "src": "/images/2022/08/D75A7833-1.webp",
+    "alt": "Siete integrantes del equipo de Bocalán, con remeras negras, en un vagón de subte"
+  },
+  "story": {
+    "title": "Qué hacemos",
+    "text": [
+      "Contamos con más de 10 años de experiencia en Argentina y 30 a nivel mundial. Somos la única organización del país que entrena perros de asistencia y, a la vez, realiza intervenciones asistidas con perros en ámbitos públicos y privados.",
+      "Ya entregamos más de 40 perros. Nos acompaña un equipo de más de 30 voluntarios: médicos, neurólogos, veterinarios, psicólogos, terapistas ocupacionales, psicomotricistas, kinesiólogos, técnicos en IAA, entrenadores e instructores."
+    ],
+    "listTitle": "Cada año ayudamos a más de 300 personas con:",
+    "list": [
+      "Entrega de perros de asistencia a personas con discapacidad física y niños con autismo",
+      "Terapias asistidas con animales para distintos grupos y ámbitos",
+      "Entrenamiento de mascotas",
+      "Talleres y charlas motivacionales en empresas y escuelas"
+    ]
+  },
+  "team": {
+    "title": "Equipo profesional",
+    "items": [
+      {
+        "name": "Margarita Ziade",
+        "role": "Fundadora y CEO de Bocalán Argentina. Psicomotricista, técnica y experta en IAA, instructora de perros de asistencia.",
+        "src": "/images/2022/08/descarga-medium.webp"
+      },
+      {
+        "name": "Fernanda López Ayala",
+        "role": "Coordinadora del área de entrenamiento de perros de asistencia y de relaciones institucionales. Instructora y técnica en IAA.",
+        "src": "/images/2022/08/D75A7286-medium.webp"
+      },
+      {
+        "name": "Guillermo Quattrocchi",
+        "role": "Coordinador del área de formación y de entrenamiento de perros de asistencia. Instructor y técnico en IAA.",
+        "src": "/images/2022/08/descarga-4-1-medium.webp"
+      },
+      {
+        "name": "Gabriela Vega",
+        "role": "Entrenadora de perros de asistencia.",
+        "src": "/images/2022/09/Gabriela-vega-1-medium.webp"
+      },
+      {
+        "name": "Yanina Vargas",
+        "role": "Licenciada en kinesiología. Técnica y experta en IAA.",
+        "src": "/images/2022/08/97C62545-29EC-46D7-8994-648F6E51A70E-medium.webp"
+      }
+    ]
+  },
+  "dogs": {
+    "title": "Staff canino",
+    "text": "Los perros que trabajan con nosotros.",
+    "items": [
+      {
+        "name": "Isidora",
+        "src": "/images/2022/08/descarga-14-medium.webp"
+      },
+      {
+        "name": "Benjamina",
+        "src": "/images/2022/08/descarga-13-medium.webp"
+      },
+      {
+        "name": "Osita",
+        "src": "/images/2022/08/descarga-11-medium.webp"
+      },
+      {
+        "name": "Torino",
+        "src": "/images/2022/08/descarga-10-medium.webp"
+      },
+      {
+        "name": "Aretha",
+        "src": "/images/2022/08/descarga-12-medium.webp"
+      },
+      {
+        "name": "Gaita",
+        "src": "/images/2022/08/descarga-9-medium.webp"
+      },
+      {
+        "name": "Pompeii",
+        "src": "/images/2022/08/descarga-8-medium.webp"
+      }
+    ]
+  },
+  "certification": {
+    "title": "Certificación ISO 9001",
+    "text": "Nuestro sistema de gestión de calidad está certificado bajo la norma ISO 9001.",
+    "src": "/images/2022/08/certificacion-large.webp"
+  },
+  "memberships": {
+    "title": "Membresías",
+    "items": [
+      {
+        "name": "Assistance Dogs International",
+        "text": "Fuimos la primera entidad de Argentina en ser miembro, y la segunda de Latinoamérica. ADI regula a las organizaciones que entrenan perros de asistencia en el mundo.",
+        "url": "https://assistancedogsinternational.org/",
+        "src": "/images/2022/08/logo-ADI-miembro-1-e1662148236787-thumbnail.webp"
+      },
+      {
+        "name": "International Association of Animal Behavior Consultants",
+        "text": "Nuestros profesionales son miembros de IAABC, que estandariza y apoya la consultoría en comportamiento animal a través de educación basada en evidencia.",
+        "url": "https://m.iaabc.org/",
+        "src": "/images/2022/12/IAABC-web.webp"
+      },
+      {
+        "name": "Animal Assisted Intervention International",
+        "text": "Somos Full Member de AAII, que ofrece estándares de práctica profesional y acreditación en terapia asistida con animales.",
+        "url": "https://aai-int.org/",
+        "src": "/images/2022/12/AAIILogoLarge-scaled.webp"
+      },
+      {
+        "name": "International Society for Animal Assisted Therapy",
+        "text": "Somos Full Member de ISAAT, que acredita el programa de nuestro curso de Técnico y Experto en Intervenciones Asistidas con Animales.",
+        "url": "https://isaat.org/",
+        "src": "/images/2022/09/LOGO_ISAAT-Kopie-1-thumbnail.webp"
+      },
+      {
+        "name": "International Association of Human-Animal Interaction Organizations",
+        "text": "Somos Full Member de IAHAIO, que estudia el vínculo humano-animal y los estándares de las intervenciones asistidas.",
+        "url": "https://iahaio.org/",
+        "src": "/images/2022/09/descarga-25-1.webp"
+      },
+      {
+        "name": "Labrador Retriever Club Argentina",
+        "text": "Somos socios del club.",
+        "src": "/images/2022/12/58775420_1068020710048821_4459315838784110592_n.webp"
+      },
+      {
+        "name": "Golden Retriever Club Argentina",
+        "text": "Somos socios del club.",
+        "src": "/images/2022/12/294971518_459976216134545_1174941561404164950_n-thumbnail.webp"
+      }
+    ]
+  },
+  "awards": {
+    "title": "Reconocimientos",
+    "items": [
+      {
+        "name": "Congreso de la Nación Argentina",
+        "text": "Declaró a Bocalán organización de interés por la primera entrega de perros de asistencia.",
+        "src": "/images/2022/09/descarga123.webp"
+      },
+      {
+        "name": "Legislatura de la Ciudad de Buenos Aires",
+        "text": "Nos declaró organización de interés socio sanitario.",
+        "src": "/images/2022/09/descarga-22.webp"
+      }
+    ]
+  }
+}

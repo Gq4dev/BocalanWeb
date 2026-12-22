@@ -1,0 +1,15 @@
+---
+import { size } from '../images';
+interface Props { items: { name: string; text: string; src: string; url?: string }[] }
+---
+<ul class="logos">
+  {Astro.props.items.map((item) => (
+    <li>
+      <img src={item.src} {...size(item.src)} alt="" loading="lazy" />
+      <div>
+        <h3>{item.url ? <a href={item.url}>{item.name}</a> : item.name}</h3>
+        <p>{item.text}</p>
+      </div>
+    </li>
+  ))}
+</ul>

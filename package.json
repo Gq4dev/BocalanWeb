@@ -8,11 +8,8 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@fontsource/poppins": "^5.3.1",
-    "@fontsource/roboto": "^5.3.1",
-    "@fontsource/ubuntu": "^5.3.1",
-    "astro": "^7.5.3",
-    "swiper": "^14.5.0"
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
+    "astro": "^7.5.3"
   },
   "devDependencies": {
     "sharp": "^0.35.6"

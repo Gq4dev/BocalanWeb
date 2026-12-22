@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Badge from '../components/Badge.astro';
+import Logos from '../components/Logos.astro';
+import data from '../data/about.json';
+import { size } from '../images';
+const { title, intro, image, story, team, dogs, certification, memberships, awards } = data;
+---
+<Base title={`${title} | Bocalán Argentina`} description={intro} preload={image.src}>
+  <PageHead title={title} text={intro} image={image} />
+  <div class="wrap topics">
+    <section class="topic">
+      <h2>{story.title}</h2>
+      <div class="prose">
+        {story.text.map((text) => <p>{text}</p>)}
+        <h3>{story.listTitle}</h3>
+        <ul class="checks">{story.list.map((text) => <li>{text}</li>)}</ul>
+      </div>
+    </section>
+  </div>
+  <section class="tint" id="equipo">
+    <div class="wrap">
+      <h2>{team.title}</h2>
+      <ul class="team">
+        {team.items.map((person) => (
+          <li>
+            <img src={person.src} {...size(person.src)} alt="" loading="lazy" />
+            <div><h3>{person.name}</h3><p>{person.role}</p></div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <section class="dogs" id="staff">
+    <div class="wrap">
+      <h2>{dogs.title}</h2>
+      <p class="lead">{dogs.text}</p>
+      <ul>{dogs.items.map((dog) => <li><Badge src={dog.src} alt={`Foto de ${dog.name}`} /><strong>{dog.name}</strong></li>)}</ul>
+    </div>
+  </section>
+  <section class="wrap section" id="membresia">
+    <h2>{memberships.title}</h2>
+    <Logos items={memberships.items} />
+  </section>
+  <section class="wrap section section-next" id="reconocimientos">
+    <h2>{awards.title}</h2>
+    <Logos items={[...awards.items, { name: certification.title, text: certification.text, src: certification.src }]} />
+  </section>
+</Base>

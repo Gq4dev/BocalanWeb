@@ -1,0 +1,25 @@
+---
+// Photo framed like the Bocalan badge: a rounded pentagon with yellow piping and a dark stitch line.
+interface Props { src: string; alt: string; focus?: string }
+const { src, alt, focus = 'xMidYMid' } = Astro.props;
+const clip = `badge-${src.replace(/\W+/g, '-')}`;
+const points = [[500, 30], [970, 372], [806, 920], [194, 920], [30, 372]];
+const radius = 90;
+const towards = ([x, y]: number[], [a, b]: number[]) => {
+  const length = Math.hypot(a - x, b - y);
+  return `${(x + ((a - x) * radius) / length).toFixed(1)} ${(y + ((b - y) * radius) / length).toFixed(1)}`;
+};
+const shape = points
+  .map((point, i) => {
+    const previous = points[(i + 4) % 5];
+    const next = points[(i + 1) % 5];
+    return `${i ? 'L' : 'M'}${towards(point, previous)} Q${point.join(' ')} ${towards(point, next)}`;
+  })
+  .join(' ') + ' Z';
+---
+<svg class="badge" viewBox="0 0 1000 950" role="img" aria-label={alt}>
+  <defs><clipPath id={clip}><path d={shape} /></clipPath></defs>
+  <image href={src} y="66" width="1000" height="860" preserveAspectRatio={`${focus} slice`} clip-path={`url(#${clip})`} />
+  <path d={shape} fill="none" stroke="var(--marigold)" stroke-width="44" />
+  <path d={shape} fill="none" stroke="var(--ink)" stroke-width="7" />
+</svg>

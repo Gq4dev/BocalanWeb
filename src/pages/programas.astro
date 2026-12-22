@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import data from '../data/programs.json';
+import { size } from '../images';
+const { index, featured, items } = data;
+---
+<Base title="Programas | Bocalán Argentina" description={index.text}>
+  <PageHead title={index.title} text={index.text} />
+  <div class="wrap catalog">
+    <a class="catalog-main" href={featured.url}>
+      <img src={featured.image.src} {...size(featured.image.src)} alt="" />
+      <div><h2>{featured.title}</h2><p>{featured.text}</p></div>
+    </a>
+    {items.map((item) => (
+      <a href={`/${item.slug}/`}>
+        <img src={item.image.src} {...size(item.image.src)} alt="" loading="lazy" />
+        <h2>{item.title}</h2>
+        <p>{item.short}</p>
+      </a>
+    ))}
+  </div>
+</Base>

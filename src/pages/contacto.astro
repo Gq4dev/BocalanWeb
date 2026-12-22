@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Form from '../components/Form.astro';
+import Field from '../components/Field.astro';
+import data from '../data/contact.json';
+---
+<Base title={`${data.title} | Bocalán Argentina`} description="Escribile a Bocalán Argentina por perros de asistencia, terapias, cursos, voluntariado o donaciones.">
+  <PageHead title={data.title} text={data.intro} />
+  <section class="wrap contact">
+    <Form subject="Consulta desde la web">
+      <div class="fields">
+        <label class="wide">
+          <span>¿Sobre qué tema es?</span>
+          <select name="Tema"><option value="">Elegí un tema</option>{data.topics.map(([value, label]) => <option data-topic={value}>{label}</option>)}</select>
+        </label>
+        <Field label="Tu nombre" autocomplete="name" />
+        <Field label="Email" type="email" required autocomplete="email" />
+        <Field label="Mensaje" long required />
+      </div>
+    </Form>
+    <div class="contact-side">
+      <h2>También por correo</h2>
+      <dl>{data.emails.map(([name, email]) => <div><dt>{name}</dt><dd><a href={`mailto:${email}`}>{email}</a></dd></div>)}</dl>
+      <h2>{data.place.title}</h2>
+      <p>{data.place.text}</p>
+    </div>
+  </section>
+</Base>
+<script>
+  // Links such as /contacto/?tema=mascotas arrive with the topic already chosen.
+  const topic = new URLSearchParams(location.search).get('tema');
+  const option = [...document.querySelectorAll<HTMLOptionElement>('[data-topic]')].find((item) => item.dataset.topic === topic);
+  if (option) option.selected = true;
+</script>

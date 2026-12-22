@@ -1,0 +1,107 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Facts from '../components/Facts.astro';
+import Form from '../components/Form.astro';
+import Field from '../components/Field.astro';
+import data from '../data/assistance.json';
+const { title, intro, image, who, programs, form } = data;
+---
+<Base title={`${title} | Bocalán Argentina`} description={`${title} ${who.items.map((item) => item.title.toLowerCase()).join(' y ')}: requisitos, programas y postulación.`} preload={image.src}>
+  <PageHead title={title} text={intro} image={image}>
+    <a class="button" href="#formulario">Postularme</a>
+  </PageHead>
+
+  <section class="wrap who">
+    <h2>{who.title}</h2>
+    <div class="who-grid">
+      {who.items.map((item) => <div><h3>{item.title}</h3><p>{item.text}</p></div>)}
+    </div>
+    <div class="notice">
+      <p><strong>Antes de postularte:</strong> {who.rule}</p>
+      <a class="button button-blue" href={who.requirements.url}>{who.requirements.label}</a>
+    </div>
+    <p>{who.equality}</p>
+  </section>
+
+  <section class="paths">
+    <div class="wrap">
+      <h2>{programs.title}</h2>
+      <div class="paths-grid">
+        {programs.items.map((item) => (
+          <article>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+            <Facts items={item.facts} />
+            <a class="button button-blue" href="#formulario" data-choose={item.title} aria-label={`${programs.button} al ${item.title}`}>{programs.button}</a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap form-section" id="formulario">
+    <div>
+      <h2>{form.title}</h2>
+      <p>{form.text}</p>
+    </div>
+    <Form subject={form.title}>
+      <div class="fields">
+        <label class="wide">
+          <span>Programa *</span>
+          <select name="Programa" required>
+            <option value="">Elegí un programa</option>
+            {programs.items.map((item) => <option>{item.title}</option>)}
+          </select>
+        </label>
+        <fieldset class="wide choice">
+          <legend>¿Para quién es el perro? *</legend>
+          <label><input type="radio" name="Para quién es el perro" value="Niño o niña con autismo" required /> Un niño o niña con autismo</label>
+          <label><input type="radio" name="Para quién es el perro" value="Persona con movilidad reducida" /> Una persona con movilidad reducida</label>
+        </fieldset>
+        <Field label="Tu nombre y apellido" required autocomplete="name" />
+        <Field label="Nombre y apellido de quien usará el perro" required />
+        <Field label="Email" type="email" required autocomplete="email" />
+        <Field label="Teléfono" type="tel" required autocomplete="tel" />
+        <Field label="Edad de quien usará el perro" type="number" required />
+        <Field label="Zona de residencia" />
+        <Field label="Diagnóstico o problemática" />
+        <Field label="¿Tiene Certificado Único de Discapacidad (CUD)?" />
+        <Field label="¿Hay otra persona con discapacidad en la familia directa?" />
+        <Field label="Ocupación de los padres" />
+        <Field label="¿Cómo está compuesta la familia? Contanos edades y mascotas" long />
+      </div>
+      <fieldset class="extra">
+        <legend>Solo para personas con movilidad reducida</legend>
+        <div class="fields">
+          <Field label="¿Con quién vive?" />
+          <Field label="¿Está trabajando actualmente?" />
+          <Field label="¿Tiene más de una problemática asociada?" />
+          <Field label="¿Tiene perro u otra mascota en su hogar?" />
+          <Field label="¿Tiene control cefálico?" />
+          <Field label="¿Se encuentra en silla de ruedas?" />
+          <Field label="¿Cómo es la rutina de un día hábil?" long />
+          <Field label="¿Qué partes de su cuerpo puede movilizar y tienen sensibilidad?" long />
+          <Field label="¿Qué programas terapéuticos realiza actualmente?" long />
+          <Field label="¿Qué posibilidades tiene de pasear al perro, alimentarlo y cuidarlo cada día?" long />
+        </div>
+      </fieldset>
+      <label class="consent"><input type="checkbox" name="Acepta el uso de sus datos" required /> <span>Acepto que mis datos se utilicen para brindarme servicios, productos y asistencia. *</span></label>
+    </Form>
+  </section>
+</Base>
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-form]')!;
+  const extra = form.querySelector<HTMLFieldSetElement>('.extra')!;
+  // A disabled fieldset is left out of the submission.
+  const update = () => {
+    const adult = new FormData(form).get('Para quién es el perro') === 'Persona con movilidad reducida';
+    extra.hidden = !adult;
+    extra.disabled = !adult;
+  };
+  form.addEventListener('change', update);
+  update();
+  document.querySelectorAll<HTMLAnchorElement>('[data-choose]').forEach((link) =>
+    link.addEventListener('click', () => (form.querySelector<HTMLSelectElement>('[name="Programa"]')!.value = link.dataset.choose!)),
+  );
+</script>

@@ -1,0 +1,94 @@
+{
+  "title": "Colaborá",
+  "intro": "Criar y entrenar a un perro de asistencia lleva unos dos años. Hay cuatro maneras de ser parte.",
+  "image": {
+    "src": "/images/2023/01/Dona-2.webp",
+    "alt": "Dos cachorros de labrador, uno negro y uno dorado, hocico con hocico"
+  },
+  "donate": {
+    "id": "dona",
+    "title": "Doná",
+    "text": "Podés aportar una sola vez o todos los meses. Tu donación nos ayuda a pagar:",
+    "list": [
+      "Los cuidados veterinarios de nuestros perros",
+      "Los traslados y elementos de los cachorros: camas, platos, correas, collares y juguetes",
+      "El plan terapéutico de niños que hacen terapia asistida con nuestro equipo"
+    ],
+    "action": {
+      "label": "Donar en Donar Online",
+      "url": "https://donaronline.org/bocalan/companeros-que-cambian-vidas"
+    }
+  },
+  "family": {
+    "id": "familia",
+    "title": "Criá un cachorro en tu casa",
+    "text": "Las familias de socialización reciben a un cachorro mientras se educa. Lo ayudan a conocer personas, otros perros y todos los estímulos de la vida diaria.",
+    "listTitle": "Qué necesitás",
+    "list": [
+      "Ir con el cachorro a la clase semanal en Casa Bocalán (Fonrouge 758), los lunes a las 19",
+      "Llevarlo a Casa Bocalán la mayor cantidad de días posible, de martes a viernes entre las 9 y las 13, y retirarlo antes de las 18",
+      "Llevarlo a las actividades para las que haga falta",
+      "No dejarlo solo más de 6 horas seguidas",
+      "Dedicar tiempo a su socialización: varios paseos al día, parque y lugares nuevos",
+      "Trabajar los objetivos que fijemos, con nuestro seguimiento",
+      "Retirar su comida por Casa Bocalán",
+      "Llevarlo a Recoleta cuando necesite veterinario"
+    ],
+    "action": {
+      "label": "Quiero postularme",
+      "url": "/contacto/?tema=familia-socializacion"
+    },
+    "image": {
+      "src": "/images/2022/09/DSC00807-e1662589335194-large.webp",
+      "alt": "Tres integrantes de una familia arrodilladas en el pasto con un cachorro de golden"
+    }
+  },
+  "volunteers": {
+    "id": "voluntarios",
+    "title": "Sé voluntario",
+    "text": "Los voluntarios nos ayudan todos los días: en eventos, actividades, terapias y entrenamientos. Lo que más necesitamos es ayuda con los traslados y el cuidado de los perros.",
+    "listTitle": "Qué necesitás",
+    "list": [
+      "Vivir en CABA",
+      "Tener disponibilidad para hacer traslados",
+      "Poder recibir a un perro en tu casa cada tanto, cuando haga falta"
+    ],
+    "action": {
+      "label": "Escribir a voluntarios",
+      "url": "mailto:voluntarios@bocalanargentina.org"
+    },
+    "image": {
+      "src": "/images/2022/09/Micaela-Spanavello.webp",
+      "alt": "Una voluntaria de pie en un parque junto a un labrador negro con pañuelo azul"
+    }
+  },
+  "companies": {
+    "id": "empresa",
+    "title": "Sumá a tu empresa",
+    "text": "Tu organización puede contribuir con la crianza, el cuidado y el entrenamiento de los perros. Hay tres niveles.",
+    "benefits": [
+      "Presencia en nuestra web",
+      "Difusión en redes sociales",
+      "Presencia en nuestros eventos",
+      "Jornadas de voluntariado corporativo"
+    ],
+    "levels": [
+      [
+        "Main Sponsor",
+        4
+      ],
+      [
+        "Amigos de Bocalán",
+        3
+      ],
+      [
+        "Acompañan",
+        2
+      ]
+    ],
+    "action": {
+      "label": "Hablar con nosotros",
+      "url": "/contacto/?tema=empresas"
+    }
+  }
+}

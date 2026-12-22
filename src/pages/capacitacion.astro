@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Facts from '../components/Facts.astro';
+import data from '../data/courses.json';
+import { size } from '../images';
+const { title, intro, image, email, classroom, items } = data;
+---
+<Base title={`${title} | Bocalán Argentina`} description={intro} preload={image.src}>
+  <PageHead title={title} text={intro} image={image}>
+    <a class="button button-line" href={classroom.url}>{classroom.label}</a>
+  </PageHead>
+  {items.map((item) => (
+    <section class="course" id={item.id}>
+      <div class="wrap">
+        <h2>{item.title}</h2>
+        <div class="course-grid">
+          <div class="prose">
+            {item.text.map((text) => <p>{text}</p>)}
+            <img src={item.image.src} {...size(item.image.src)} alt={item.image.alt} loading="lazy" />
+          </div>
+          <div>
+            <Facts items={item.facts} />
+            <a class="button button-blue" href={`/contacto/?tema=${item.topic}`} aria-label={`Quiero inscribirme en ${item.title}`}>Quiero inscribirme</a>
+            <p class="course-mail">¿Dudas? Escribinos a <a href={`mailto:${email}`}>{email}</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  ))}
+</Base>

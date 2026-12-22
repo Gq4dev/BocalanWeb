@@ -1,0 +1,83 @@
+{
+  "title": "Perros de asistencia",
+  "intro": "Son una ayuda técnica que da mayor autonomía a las personas con discapacidad. Los criamos, los entrenamos y los entregamos nosotros.",
+  "image": {
+    "src": "/images/2022/09/Bocalan-1170x780-1.webp",
+    "alt": "Un labrador negro apoya las patas sobre la silla de ruedas de una mujer y la mira"
+  },
+  "who": {
+    "title": "Para quiénes son",
+    "items": [
+      {
+        "title": "Niños con autismo menores de 10 años",
+        "text": "El perro ayuda a mejorar la inserción del niño y su familia en la vida social. Ponemos énfasis en la seguridad vial."
+      },
+      {
+        "title": "Personas con discapacidad física",
+        "text": "El perro colabora en las actividades de la vida diaria."
+      }
+    ],
+    "rule": "Por normativa de la organización internacional a la que pertenecemos, solo podemos entregar perros de asistencia a familias donde haya una sola persona con discapacidad y a usuarios que tengan una sola discapacidad.",
+    "equality": "Valoramos todas las solicitudes, sin distinción de religión, raza o sexo.",
+    "requirements": {
+      "label": "Leer los requisitos (PDF)",
+      "url": "https://drive.google.com/file/d/1b_tsQh9HLBnfhe7fwwdiSLH6P3iOMGTs/view"
+    }
+  },
+  "programs": {
+    "title": "Elegí cómo postularte",
+    "items": [
+      {
+        "title": "Programa Solidario",
+        "text": "Cada año entregamos perros en forma gratuita a quienes más lo necesitan. El perro se entrega en comodato y queda bajo supervisión de Bocalán.",
+        "facts": [
+          [
+            "Costo",
+            "Gratuito"
+          ],
+          [
+            "Postulación",
+            "Solo en noviembre"
+          ],
+          [
+            "Entrega",
+            "Generalmente en mayo"
+          ]
+        ]
+      },
+      {
+        "title": "Programa Sponsor",
+        "text": "La familia busca y presenta a una empresa, padrinos o donantes particulares. Sus donaciones cubren el entrenamiento, y el perro se entrega en comodato.",
+        "facts": [
+          [
+            "Costo",
+            "Gratuito para la familia"
+          ],
+          [
+            "Para quién",
+            "Quienes necesitan un perro de inmediato"
+          ]
+        ]
+      },
+      {
+        "title": "Familia Partner",
+        "text": "La familia participa en un proyecto conjunto con Bocalán a través de una donación directa, destinada al entrenamiento y la entrega del perro.",
+        "facts": [
+          [
+            "Costo",
+            "Donación de la familia"
+          ],
+          [
+            "Para quién",
+            "Quienes quieren ser parte del proyecto"
+          ]
+        ]
+      }
+    ],
+    "button": "Postularme"
+  },
+  "form": {
+    "title": "Quiero un perro de asistencia",
+    "text": "Completá el formulario y esperá a que te contactemos. Los campos con * son obligatorios."
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Cursos",
+  "intro": "Formate con el equipo que entrena perros de asistencia y trabaja en intervenciones asistidas todos los días.",
+  "image": {
+    "src": "/images/2022/12/curso-de-entrenamiento-large.webp",
+    "alt": "Un grupo de alumnos con sus perros en una práctica nocturna al aire libre"
+  },
+  "email": "formacion@bocalanargentina.org",
+  "classroom": {
+    "label": "Ya soy alumno: entrar al aula virtual",
+    "url": "https://moodle.gq4dev.com/"
+  },
+  "items": [
+    {
+      "id": "intervencion",
+      "topic": "curso-iaa",
+      "title": "Técnico y Experto en Intervenciones Asistidas con Animales",
+      "text": [
+        "Te damos un marco teórico para aplicar esta herramienta en tu espacio clínico de trabajo.",
+        "Si no sos profesional de la salud o la educación, el curso te prepara para el rol de técnico: entrenamiento básico de los perros, su manejo durante una sesión y la planificación dentro de un equipo profesional."
+      ],
+      "facts": [
+        [
+          "Comienza",
+          "Cada año, en mayo"
+        ],
+        [
+          "Modalidad",
+          "Presencial para quienes viven en CABA y GBA, con módulos específicos para quienes se suman desde el interior o el exterior. La inscripción incluye clases online y grabadas, tutorías con docentes y compañeros, y ejercicios prácticos."
+        ],
+        [
+          "Acreditación",
+          "ISAAT, International Society for Animal Assisted Therapy"
+        ]
+      ],
+      "image": {
+        "src": "/images/2022/12/Tecnico-large.webp",
+        "alt": "Alumnos practican con un perro que lleva un chaleco verde"
+      }
+    },
+    {
+      "id": "asistencia",
+      "topic": "curso-asistencia",
+      "title": "Entrenamiento de Perros de Asistencia",
+      "text": [
+        "Para público en general, y en especial para estudiantes y entrenadores que quieran conocer el manejo y entrenamiento de perros de asistencia dentro de un marco internacional.",
+        "Los alumnos trabajan en grupos. Cada grupo tiene un perro a su cuidado y lo entrena durante la cursada. Quienes cursan a distancia necesitan contar con un perro.",
+        "Dictan el curso, entre otros, Margarita Ziade, Marcela Pala, Guillermo Quattrocchi y Fernanda López Ayala."
+      ],
+      "facts": [
+        [
+          "Comienza",
+          "Cada año, en agosto"
+        ],
+        [
+          "Duración",
+          "Cuatro meses y medio"
+        ],
+        [
+          "Modalidad",
+          "Presencial para quienes viven en CABA y GBA, con módulos específicos para quienes se suman desde el interior o el exterior. La inscripción incluye clases online y grabadas, tutorías con docentes y compañeros, y ejercicios prácticos."
+        ],
+        [
+          "Horario presencial",
+          "En Villa Luro. Sábados de 10 a 13 y de 14:30 a 18:30; domingos de 10 a 13"
+        ],
+        [
+          "Certificación",
+          "Certificado de asistencia y diploma final con la aprobación"
+        ]
+      ],
+      "image": {
+        "src": "/images/2022/12/Contacto.webp",
+        "alt": "Cuatro integrantes del equipo de Bocalán sonríen a la cámara"
+      }
+    }
+  ]
+}

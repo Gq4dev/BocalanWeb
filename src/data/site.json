@@ -1,0 +1,68 @@
+{
+  "nav": [
+    {
+      "label": "Programas",
+      "url": "/programas/"
+    },
+    {
+      "label": "Perros de asistencia",
+      "url": "/perros-de-asistencia/"
+    },
+    {
+      "label": "Terapias",
+      "url": "/iaa-intervenciones-asistidas-con-animales/"
+    },
+    {
+      "label": "Cursos",
+      "url": "/capacitacion/"
+    },
+    {
+      "label": "Colaborá",
+      "url": "/colabora/"
+    },
+    {
+      "label": "Nosotros",
+      "url": "/nosotros/"
+    }
+  ],
+  "contact": {
+    "label": "Contacto",
+    "url": "/contacto/"
+  },
+  "footer": {
+    "email": "info@bocalanargentina.org",
+    "place": "Villa Luro, Ciudad de Buenos Aires",
+    "links": [
+      {
+        "label": "Todos los programas",
+        "url": "/programas/"
+      },
+      {
+        "label": "Preguntas frecuentes",
+        "url": "/preguntas-frecuentes/"
+      },
+      {
+        "label": "Noticias y prensa",
+        "url": "/noticias/"
+      },
+      {
+        "label": "Aula virtual",
+        "url": "https://moodle.gq4dev.com/"
+      }
+    ],
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/bocalanargentina/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/bocalanargentina"
+      },
+      {
+        "label": "X (Twitter)",
+        "url": "https://twitter.com/BocalanArg"
+      }
+    ]
+  }
+}

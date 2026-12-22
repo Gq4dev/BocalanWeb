@@ -1,8 +1,0 @@
----
-import { linkAttrs } from '../../lib/elements';
-const { s } = Astro.props;
-const Tag = s.header_size ?? 'h2';
----
-<Tag class={`elementor-heading-title elementor-size-${s.size ?? 'default'}`}>
-  {s.link ? <a {...linkAttrs(s.link)} set:html={s.title} /> : <Fragment set:html={s.title} />}
-</Tag>

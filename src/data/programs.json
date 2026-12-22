@@ -1,0 +1,193 @@
+{
+  "index": {
+    "title": "Programas",
+    "text": "Perros de asistencia, terapias y entrenamiento. Cada programa responde a una necesidad distinta."
+  },
+  "featured": {
+    "title": "Perros de asistencia",
+    "text": "Para niños con autismo menores de 10 años y personas con discapacidad física.",
+    "url": "/perros-de-asistencia/",
+    "image": {
+      "src": "/images/2022/08/foto-curso-de-entrenamiento-1.webp",
+      "alt": "Una nena y una entrenadora sentadas en el pasto junto a un labrador negro con chaleco azul"
+    }
+  },
+  "items": [
+    {
+      "slug": "iaa-intervenciones-asistidas-con-animales",
+      "title": "Intervenciones asistidas con animales",
+      "short": "Terapias, actividades recreativas y talleres con perros entrenados.",
+      "intro": "Terapias, actividades y talleres con perros, a cargo de profesionales de la salud y técnicos formados.",
+      "image": {
+        "src": "/images/2022/08/IAA2.webp",
+        "alt": "Tres chicos sentados en el piso juegan con un labrador negro durante una sesión"
+      },
+      "sections": [
+        {
+          "title": "Terapia asistida",
+          "text": [
+            "Buscamos mejorar la calidad de vida de las personas y motivar su proceso de habilitación o rehabilitación.",
+            "Las sesiones se hacen en nuestro consultorio de Villa Luro y en espacios de salud públicos y privados. Las guía un equipo de profesionales de la salud, técnicos y perros seleccionados y entrenados para esta tarea."
+          ]
+        },
+        {
+          "title": "Actividades recreativas",
+          "text": [
+            "Propuestas lúdicas y recreativas asistidas con animales."
+          ]
+        },
+        {
+          "title": "Talleres educativos",
+          "text": [
+            "Workshops para instituciones educativas y empresas."
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "src": "/images/2022/08/intervenci-1.webp",
+          "alt": "Un chico trabaja sobre una pelota con un perro y dos terapeutas"
+        },
+        {
+          "src": "/images/2022/12/A5WAITKSZFH7JAPM5QOS7A5DBM.webp",
+          "alt": "Un grupo de chicos en ronda durante una actividad con un labrador negro"
+        }
+      ],
+      "action": {
+        "title": "Consultá por una terapia",
+        "text": "Contanos para quién es y te asesoramos.",
+        "topic": "terapias",
+        "email": "iaa@bocalanargentina.org"
+      }
+    },
+    {
+      "slug": "perro-de-soporte-emocional",
+      "title": "Perros de soporte emocional",
+      "short": "Apoyo emocional y ayuda para la interacción social.",
+      "intro": "Contribuyen a mejorar la interacción social de la persona y le dan apoyo emocional.",
+      "image": {
+        "src": "/images/2022/12/Perros-de-soporte-emocional-1-large.webp",
+        "alt": "Un labrador negro con chaleco azul sentado junto a una ventana"
+      },
+      "sections": [
+        {
+          "title": "En qué ayudan",
+          "text": [
+            "Son una ayuda técnica específica frente a dificultades particulares, como las motoras, y un complemento en el tratamiento de las fobias."
+          ]
+        },
+        {
+          "title": "A quiénes podemos entregar un perro",
+          "text": [
+            "Por normativa de la organización internacional a la que pertenecemos, solo podemos entregar perros de asistencia a familias donde haya una sola persona con discapacidad y a usuarios que tengan una sola discapacidad."
+          ]
+        }
+      ],
+      "action": {
+        "title": "Consultá por este programa",
+        "text": "Escribinos y te contamos cómo funciona.",
+        "topic": "soporte-emocional",
+        "email": "info@bocalanargentina.org"
+      }
+    },
+    {
+      "slug": "perros-de-familia",
+      "title": "Perros de familia",
+      "short": "Perros ya educados que cambiaron de carrera.",
+      "intro": "Perros educados y entrenados por nosotros, para familias que necesitan un compañero preparado pero no un perro de asistencia.",
+      "image": {
+        "src": "/images/2022/12/Colabora.webp",
+        "alt": "Dos labradores claros, uno apoya el hocico sobre el otro"
+      },
+      "sections": [
+        {
+          "title": "Perros que cambian de carrera",
+          "text": [
+            "Entrenamos uno a uno, con los criterios de Assistance Dogs International. No todos los perros alcanzan las exigencias para ser perros de asistencia, y eso no les quita nada: son excelentes perros, con un entrenamiento específico, que pueden ayudar mucho en una casa."
+          ]
+        },
+        {
+          "title": "En qué se diferencian",
+          "text": [
+            "Facilitan actividades de la vida familiar, pero no tienen el acceso a lugares públicos de un perro de asistencia ni brindan ese tipo de ayuda específica."
+          ]
+        },
+        {
+          "title": "Cómo se entregan",
+          "text": [
+            "Las familias se postulan y entregamos un perro cada vez que hay uno disponible.",
+            "La familia abona un valor que fija la asociación. Cubre el valor del perro y sus gastos durante unos dos años, no su entrenamiento."
+          ]
+        }
+      ],
+      "action": {
+        "title": "Postulá a tu familia",
+        "text": "Contanos cómo es tu casa y qué necesitan.",
+        "topic": "perros-de-familia",
+        "email": "info@bocalanargentina.org"
+      }
+    },
+    {
+      "slug": "entrenamiento-de-mascota",
+      "title": "Entrenamiento de mascotas",
+      "short": "Para convivir mejor con tu perro, cachorro o adulto.",
+      "intro": "La llegada de un perro cambia la dinámica de la casa. Te ayudamos a comprenderlo y a incluirlo en la vida cotidiana.",
+      "image": {
+        "src": "/images/2022/09/quiero-donar-1.webp",
+        "alt": "Un cachorro de labrador color chocolate echado en el pasto"
+      },
+      "sections": [
+        {
+          "title": "Qué trabajamos",
+          "list": [
+            "Obediencia básica",
+            "Comportamiento en la calle",
+            "Problemas de conducta específicos"
+          ]
+        },
+        {
+          "title": "Cómo son las clases",
+          "text": [
+            "Individuales y personalizadas, para cachorros y adultos. Formamos a los perros y también a sus humanos."
+          ]
+        },
+        {
+          "title": "¿Mi perro puede ser perro de asistencia?",
+          "text": [
+            "No entrenamos perros particulares para asistencia. A los nuestros los seleccionamos y entrenamos desde cachorros."
+          ]
+        }
+      ],
+      "action": {
+        "title": "Consultá por las clases",
+        "text": "Contanos la edad de tu perro y qué te gustaría trabajar.",
+        "topic": "mascotas",
+        "email": "info@bocalanargentina.org"
+      }
+    },
+    {
+      "slug": "perros-de-asistencia-judicial",
+      "title": "Perros de asistencia judicial",
+      "short": "Perros de asistencia para el ámbito judicial.",
+      "intro": "Un programa para llevar perros de asistencia al ámbito judicial, bajo estándares internacionales.",
+      "image": {
+        "src": "/images/2022/12/asistencia-judicial-medium_large.webp",
+        "alt": "Un labrador claro de espaldas, con un chaleco amarillo que dice Perro de asistencia judicial"
+      },
+      "sections": [
+        {
+          "title": "Nuestra alianza",
+          "text": [
+            "Trabajamos junto a Courthouse Dogs Foundation, la fundación pionera a nivel mundial en el uso de perros de asistencia en la Justicia. Esa alianza nos permite aplicar el programa en forma adecuada en nuestro país."
+          ]
+        }
+      ],
+      "action": {
+        "title": "¿Trabajás en la Justicia?",
+        "text": "Escribinos para conocer el programa.",
+        "topic": "judicial",
+        "email": "info@bocalanargentina.org"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import data from '../data/programs.json';
+import { size } from '../images';
+
+export function getStaticPaths() {
+  return data.items.map((item) => ({ params: { program: item.slug }, props: { item } }));
+}
+const { item } = Astro.props as { item: any };
+const others = [data.featured, ...data.items.map((other) => ({ ...other, url: `/${other.slug}/`, text: other.short }))].filter((other) => other.title !== item.title);
+---
+<Base title={`${item.title} | Bocalán Argentina`} description={item.intro} preload={item.image.src}>
+  <PageHead title={item.title} text={item.intro} image={item.image}>
+    <a class="button" href={`/contacto/?tema=${item.action.topic}`}>{item.action.title.startsWith('¿') ? 'Escribinos' : item.action.title}</a>
+  </PageHead>
+  <div class="wrap topics">
+    {item.sections.map((section: any) => (
+      <section class="topic">
+        <h2>{section.title}</h2>
+        <div class="prose">
+          {section.text?.map((text: string) => <p>{text}</p>)}
+          {section.list && <ul class="checks">{section.list.map((text: string) => <li>{text}</li>)}</ul>}
+        </div>
+      </section>
+    ))}
+  </div>
+  {item.photos && (
+    <div class="wrap photo-pair">{item.photos.map((photo: any) => <img src={photo.src} {...size(photo.src)} alt={photo.alt} loading="lazy" />)}</div>
+  )}
+  <section class="ask">
+    <div class="wrap ask-row">
+      <div>
+        <h2>{item.action.title}</h2>
+        <p>{item.action.text} También podés escribir a <a href={`mailto:${item.action.email}`}>{item.action.email}</a>.</p>
+      </div>
+      <a class="button button-ink" href={`/contacto/?tema=${item.action.topic}`}>Escribinos</a>
+    </div>
+  </section>
+  <nav class="wrap others" aria-label="Otros programas">
+    <h2>Otros programas</h2>
+    <ul>{others.map((other) => <li><a href={other.url}><strong>{other.title}</strong>{other.text}</a></li>)}</ul>
+  </nav>
+</Base>

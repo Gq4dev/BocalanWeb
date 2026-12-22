@@ -1,0 +1,8 @@
+---
+interface Props { label: string; type?: string; required?: boolean; long?: boolean; autocomplete?: any }
+const { label, type = 'text', required, long, autocomplete } = Astro.props;
+---
+<label class:list={{ wide: long }}>
+  <span>{label}{required && '\u00a0*'}</span>
+  {long ? <textarea name={label} rows="3" required={required} /> : <input name={label} type={type} required={required} autocomplete={autocomplete} min={type === 'number' ? 0 : undefined} />}
+</label>

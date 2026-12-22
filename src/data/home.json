@@ -1,0 +1,225 @@
+{
+  "seo": {
+    "title": "Bocalán Argentina | Perros de asistencia y terapias con perros",
+    "description": "Entrenamos y entregamos perros de asistencia para niños con autismo y personas con discapacidad física. También brindamos terapias asistidas con perros en Villa Luro."
+  },
+  "hero": {
+    "title": "Perros de asistencia para niños con autismo y personas con discapacidad física",
+    "text": "Los entrenamos en Buenos Aires y acompañamos a cada familia. También brindamos terapias asistidas con perros en nuestro consultorio de Villa Luro.",
+    "primary": {
+      "label": "Quiero un perro de asistencia",
+      "url": "/perros-de-asistencia/"
+    },
+    "secondary": {
+      "label": "Consultar por terapias",
+      "url": "/iaa-intervenciones-asistidas-con-animales/"
+    },
+    "image": {
+      "src": "/images/2022/08/Copia-de-D75A7912-1-1.webp",
+      "alt": "Un chico sentado en el pasto abraza a un labrador negro con chaleco azul de Bocalán"
+    }
+  },
+  "needs": {
+    "title": "¿Qué estás buscando?",
+    "text": "Elegí la situación más parecida a la tuya y te llevamos al programa que corresponde.",
+    "items": [
+      {
+        "need": "Mi hijo o hija tiene autismo",
+        "program": "Perros de asistencia",
+        "note": "Para menores de 10 años. Trabajamos la seguridad en la calle y la vida social de la familia.",
+        "url": "/perros-de-asistencia/"
+      },
+      {
+        "need": "Tengo una discapacidad física",
+        "program": "Perros de asistencia",
+        "note": "El perro colabora en las actividades de la vida diaria.",
+        "url": "/perros-de-asistencia/"
+      },
+      {
+        "need": "Quiero hacer terapia con perros",
+        "program": "Intervenciones asistidas",
+        "note": "Sesiones con profesionales de la salud, en Villa Luro y en instituciones.",
+        "url": "/iaa-intervenciones-asistidas-con-animales/"
+      },
+      {
+        "need": "Necesito apoyo emocional",
+        "program": "Perros de soporte emocional",
+        "note": "Un complemento frente a fobias y dificultades en la interacción social.",
+        "url": "/perro-de-soporte-emocional/"
+      },
+      {
+        "need": "Busco un perro ya entrenado para casa",
+        "program": "Perros de familia",
+        "note": "Perros educados que cambiaron de carrera y no serán perros de asistencia.",
+        "url": "/perros-de-familia/"
+      },
+      {
+        "need": "Quiero educar a mi perro",
+        "program": "Entrenamiento de mascotas",
+        "note": "Obediencia básica, paseo en la calle y problemas de conducta.",
+        "url": "/entrenamiento-de-mascota/"
+      }
+    ],
+    "extra": {
+      "text": "¿Trabajás en la Justicia?",
+      "label": "Conocé los perros de asistencia judicial",
+      "url": "/perros-de-asistencia-judicial/"
+    }
+  },
+  "paths": {
+    "title": "Tres maneras de recibir un perro de asistencia",
+    "text": "En los programas Solidario y Sponsor el perro se entrega en forma gratuita y en comodato.",
+    "items": [
+      {
+        "title": "Programa Solidario",
+        "text": "Cada año entregamos perros en forma gratuita a quienes más lo necesitan.",
+        "when": "Te postulás en noviembre. La entrega suele ser en mayo."
+      },
+      {
+        "title": "Programa Sponsor",
+        "text": "Tu familia presenta a una empresa, padrinos o donantes que cubren el costo del entrenamiento.",
+        "when": "Para quienes necesitan un perro de inmediato."
+      },
+      {
+        "title": "Familia Partner",
+        "text": "Tu familia participa del proyecto con una donación directa destinada al entrenamiento y la entrega.",
+        "when": "Un proyecto conjunto con Bocalán."
+      }
+    ],
+    "rule": "Por normativa internacional, solo podemos entregar perros de asistencia a familias con una sola persona con discapacidad, y a usuarios con una sola discapacidad.",
+    "action": {
+      "label": "Ver requisitos y postularme",
+      "url": "/perros-de-asistencia/"
+    }
+  },
+  "stories": {
+    "title": "Historias con nuestros perros",
+    "main": {
+      "title": "Juan y Harley",
+      "text": "La historia de un nene con autismo y la perra que le cambió la vida.",
+      "source": "Infobae, julio de 2019",
+      "url": "https://www.infobae.com/sociedad/2019/07/05/juan-y-harley-la-conmovedora-historia-de-un-nene-con-autismo-y-su-perra-que-le-cambio-la-vida/",
+      "image": {
+        "src": "/images/2022/09/Juan-autismo-1-large.webp",
+        "alt": "Una familia sentada en un banco de plaza con su labrador, que lleva un chaleco azul"
+      }
+    },
+    "more": [
+      {
+        "title": "El reencuentro de un niño y su perra, separados por la pandemia",
+        "source": "Infobae, agosto de 2020",
+        "url": "https://www.infobae.com/sociedad/2020/08/19/el-emotivo-reencuentro-de-un-nino-con-autismo-y-su-perra-de-asistencia-separados-por-la-pandemia/"
+      },
+      {
+        "title": "Torino y Gaita, los perros que visitan geriátricos y hospitales",
+        "source": "La Nación, julio de 2019",
+        "url": "https://www.lanacion.com.ar/buenos-aires/los-perros-que-visitan-geriatricos-y-hospitales-para-ayudar-en-los-tratamientos-nid2272368/"
+      }
+    ],
+    "all": {
+      "label": "Ver todas las noticias",
+      "url": "/noticias/"
+    }
+  },
+  "about": {
+    "title": "Más de 40 perros entregados",
+    "text": "Somos una asociación civil sin fines de lucro. Cada año ayudamos a más de 300 personas, gracias a un equipo de más de 30 voluntarios entre profesionales de la salud, veterinarios y entrenadores.",
+    "accreditation": "Fuimos la primera entidad de Argentina en ser miembro de Assistance Dogs International, la organización que regula a quienes entrenan perros de asistencia en el mundo.",
+    "action": {
+      "label": "Conocé al equipo",
+      "url": "/nosotros/"
+    },
+    "image": {
+      "src": "/images/2022/08/D75A7397.webp",
+      "alt": "Una mujer en silla de ruedas motorizada pasea junto a un labrador negro con chaleco de Bocalán"
+    },
+    "logo": {
+      "src": "/images/2022/08/logo_ADI_miembro-removebg-preview-large.webp",
+      "alt": "Miembro acreditado de Assistance Dogs International"
+    }
+  },
+  "help": {
+    "title": "Ayudanos a criar al próximo",
+    "text": "Un perro de asistencia necesita cuidados, comida, entrenamiento y una casa donde crecer.",
+    "donate": {
+      "label": "Donar",
+      "url": "https://donaronline.org/bocalan/perros-que-dan-calidad-de-vida"
+    },
+    "image": {
+      "src": "/images/2023/01/Dona-2.webp",
+      "alt": "Dos cachorros de labrador, uno negro y uno dorado, hocico con hocico"
+    },
+    "items": [
+      {
+        "title": "Criá un cachorro en tu casa",
+        "text": "Sumate como familia de socialización.",
+        "url": "/colabora/#familia"
+      },
+      {
+        "title": "Sé voluntario",
+        "text": "Ayudá con traslados, eventos y cuidados.",
+        "url": "/colabora/#voluntarios"
+      },
+      {
+        "title": "Sumá a tu empresa",
+        "text": "Acompañá la crianza y el entrenamiento.",
+        "url": "/colabora/#empresa"
+      }
+    ]
+  },
+  "training": {
+    "title": "Formate con nosotros",
+    "text": "Cursos anuales con modalidad presencial y a distancia.",
+    "items": [
+      {
+        "title": "Técnico y Experto en Intervenciones Asistidas con Animales",
+        "when": "Comienza en mayo",
+        "url": "/capacitacion/#intervencion"
+      },
+      {
+        "title": "Entrenamiento de Perros de Asistencia",
+        "when": "Comienza en agosto",
+        "url": "/capacitacion/#asistencia"
+      }
+    ]
+  },
+  "sponsors": {
+    "title": "Nos acompañan",
+    "items": [
+      {
+        "name": "Pawnia",
+        "url": "https://tienda.pawnia.com.ar/",
+        "src": "/images/2022/08/logo-111642424-1596488457-689f7430b93d90fae229d89616d13f441596488457.png-_1_-large.webp"
+      },
+      {
+        "name": "Eukanuba",
+        "url": "https://www.eukanuba.com/ar",
+        "src": "/images/2022/09/2-removebg-preview-large.webp"
+      },
+      {
+        "name": "Centro Veterinario Paunero",
+        "url": "https://www.cvpaunero.com/",
+        "src": "/images/2022/09/ca7963_f88b5f85a571428e8c53cb6d71f59605_mv2-removebg-preview-large.webp"
+      },
+      {
+        "name": "Tetom",
+        "src": "/images/2022/09/12.webp"
+      },
+      {
+        "name": "Labyes",
+        "url": "https://labyes.com/",
+        "src": "/images/2022/09/11-removebg-preview.webp"
+      },
+      {
+        "name": "Emova",
+        "url": "https://emova.com.ar/",
+        "src": "/images/2022/09/8-medium_large.webp"
+      },
+      {
+        "name": "IRSA",
+        "url": "https://www.irsa.com.ar/",
+        "src": "/images/2022/09/irsa-propiedades-comerciales-squarelogo-1635952195708-removebg-preview-large.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Contacto",
+  "intro": "Contanos qué necesitás y te respondemos por correo.",
+  "topics": [
+    [
+      "terapias",
+      "Terapias e intervenciones asistidas"
+    ],
+    [
+      "perros-de-asistencia",
+      "Perros de asistencia"
+    ],
+    [
+      "soporte-emocional",
+      "Perros de soporte emocional"
+    ],
+    [
+      "judicial",
+      "Perros de asistencia judicial"
+    ],
+    [
+      "mascotas",
+      "Entrenamiento de mascotas"
+    ],
+    [
+      "perros-de-familia",
+      "Perros de familia"
+    ],
+    [
+      "curso-iaa",
+      "Curso de intervenciones asistidas con animales"
+    ],
+    [
+      "curso-asistencia",
+      "Curso de entrenamiento de perros de asistencia"
+    ],
+    [
+      "familia-socializacion",
+      "Ser familia de socialización"
+    ],
+    [
+      "empresas",
+      "Colaborar desde mi empresa"
+    ],
+    [
+      "otro",
+      "Otro tema"
+    ]
+  ],
+  "emails": [
+    [
+      "Consultas generales",
+      "info@bocalanargentina.org"
+    ],
+    [
+      "Terapias",
+      "iaa@bocalanargentina.org"
+    ],
+    [
+      "Cursos",
+      "formacion@bocalanargentina.org"
+    ],
+    [
+      "Voluntariado",
+      "voluntarios@bocalanargentina.org"
+    ]
+  ],
+  "place": {
+    "title": "Casa Bocalán",
+    "text": "Fonrouge 758, Villa Luro, Ciudad de Buenos Aires"
+  }
+}

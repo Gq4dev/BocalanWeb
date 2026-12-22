@@ -1,0 +1,12 @@
+---
+interface Props { subject: string }
+const email = 'info@bocalanargentina.org';
+---
+<form data-form data-endpoint={import.meta.env.PUBLIC_FORM_ENDPOINT} data-email={email} data-subject={Astro.props.subject}>
+  <slot />
+  <button class="button button-blue" type="submit">Enviar</button>
+  <p class="form-status" role="status"></p>
+</form>
+<script>
+  import '../scripts/form.ts';
+</script>

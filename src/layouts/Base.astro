@@ -1,0 +1,65 @@
+---
+import '@fontsource-variable/atkinson-hyperlegible-next';
+import '../styles/redesign.css';
+import site from '../data/site.json';
+
+interface Props { title: string; description: string; preload?: string }
+const { title, description, preload } = Astro.props;
+const { nav, contact, footer } = site;
+const current = (href: string) => (Astro.url.pathname === href ? 'page' : undefined);
+const url = new URL(Astro.url.pathname, Astro.site);
+const logo = '/images/2022/08/mca_bocalan_fdo_osc_1-large.webp';
+---
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#2f4b7c" />
+    <link rel="canonical" href={url} />
+    <link rel="icon" href="/favicon.png" />
+    {preload && <link rel="preload" as="image" href={preload} />}
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:type" content="website" />
+    {preload && <meta property="og:image" content={new URL(preload, Astro.site)} />}
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Ir al contenido</a>
+    <header class="top">
+      <div class="wrap top-row">
+        <a class="logo" href="/"><img src={logo} width="1024" height="495" alt="Bocalán Argentina, inicio" /></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+        <nav id="menu" aria-label="Principal">
+          {nav.map((item) => <a href={item.url} aria-current={current(item.url)}>{item.label}</a>)}
+          <a class="nav-contact" href={contact.url} aria-current={current(contact.url)}>{contact.label}</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido"><slot /></main>
+    <footer class="foot">
+      <div class="wrap foot-row">
+        <img src={logo} width="1024" height="495" alt="Bocalán Argentina" loading="lazy" />
+        <address>
+          <a href={`mailto:${footer.email}`}>{footer.email}</a>
+          <span>{footer.place}</span>
+        </address>
+        <ul>{footer.links.map((item) => <li><a href={item.url}>{item.label}</a></li>)}</ul>
+        <ul>{footer.social.map((item) => <li><a href={item.url}>{item.label}</a></li>)}</ul>
+      </div>
+    </footer>
+    <script>
+      const button = document.querySelector<HTMLButtonElement>('.menu-button')!;
+      const setOpen = (open: boolean) => button.setAttribute('aria-expanded', String(open));
+      button.addEventListener('click', () => setOpen(button.getAttribute('aria-expanded') !== 'true'));
+      document.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape' || button.getAttribute('aria-expanded') !== 'true') return;
+        setOpen(false);
+        button.focus();
+      });
+    </script>
+  </body>
+</html>

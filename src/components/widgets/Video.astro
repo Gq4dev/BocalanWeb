@@ -1,7 +1,0 @@
----
-const { s } = Astro.props;
-const videoId = new URL(s.youtube_url).searchParams.get('v');
----
-<div class="elementor-wrapper elementor-open-inline video-frame">
-  <iframe src={`https://www.youtube-nocookie.com/embed/${videoId}`} title="Video de Bocalán Argentina" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-</div>

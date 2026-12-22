@@ -1,0 +1,105 @@
+{
+  "title": "Preguntas frecuentes",
+  "intro": "Si no encontrás tu respuesta, escribinos.",
+  "groups": [
+    {
+      "title": "Perros de asistencia",
+      "items": [
+        {
+          "q": "¿Qué es un perro de asistencia?",
+          "a": "Es una ayuda técnica que da mayor autonomía a las personas con discapacidad. Entrenamos y entregamos perros para niños con autismo menores de 10 años y para personas con movilidad reducida.",
+          "link": {
+            "label": "Ver el programa",
+            "url": "/perros-de-asistencia/"
+          }
+        },
+        {
+          "q": "Quiero que mi perro sea perro de asistencia. ¿Lo entrenan?",
+          "a": "No. Solo entrenamos a nuestros propios perros, que el equipo selecciona y prepara desde cachorros."
+        },
+        {
+          "q": "¿Entrenan perros de apoyo emocional?",
+          "a": "Sí. Conocé el programa o escribinos para más información.",
+          "link": {
+            "label": "Ver soporte emocional",
+            "url": "/perro-de-soporte-emocional/"
+          }
+        },
+        {
+          "q": "¿Qué es un perro de compañía?",
+          "a": "Es un perro que convive con una familia y no cumple una función de ayuda social. Para mejorar la convivencia damos clases individuales y personalizadas.",
+          "link": {
+            "label": "Ver entrenamiento de mascotas",
+            "url": "/entrenamiento-de-mascota/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Terapias",
+      "items": [
+        {
+          "q": "A mi hijo o hija le diagnosticaron TEA. ¿Cómo nos pueden ayudar?",
+          "a": "Con terapias asistidas y, si tiene menos de 10 años, con un perro de asistencia. Escribinos a iaa@bocalanargentina.org y nuestros profesionales te asesoran.",
+          "link": {
+            "label": "Escribir a iaa@bocalanargentina.org",
+            "url": "mailto:iaa@bocalanargentina.org"
+          }
+        },
+        {
+          "q": "¿En qué consiste la terapia asistida con animales?",
+          "a": "Busca mejorar la calidad de vida y la habilitación o rehabilitación de una persona a través de la interacción con animales, en un ambiente diseñado y controlado por profesionales.",
+          "link": {
+            "label": "Ver intervenciones asistidas",
+            "url": "/iaa-intervenciones-asistidas-con-animales/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Participar",
+      "items": [
+        {
+          "q": "¿Qué es una familia de socialización?",
+          "a": "Es una familia que recibe a un cachorro mientras se educa: lo cuida, lo trae a sus actividades en Villa Luro y lo acompaña en su formación.",
+          "link": {
+            "label": "Ver requisitos",
+            "url": "/colabora/#familia"
+          }
+        },
+        {
+          "q": "¿Cómo hago voluntariado?",
+          "a": "Escribinos a voluntarios@bocalanargentina.org y te contamos cómo participar.",
+          "link": {
+            "label": "Ver requisitos",
+            "url": "/colabora/#voluntarios"
+          }
+        },
+        {
+          "q": "¿Cómo puedo donar?",
+          "a": "A través de Donar Online, una sola vez o todos los meses.",
+          "link": {
+            "label": "Donar",
+            "url": "https://donaronline.org/bocalan/perros-que-dan-calidad-de-vida"
+          }
+        },
+        {
+          "q": "¿Dan cursos?",
+          "a": "Sí: uno de entrenamiento de perros de asistencia y otro de técnico y experto en intervenciones asistidas con animales.",
+          "link": {
+            "label": "Ver cursos",
+            "url": "/capacitacion/"
+          }
+        },
+        {
+          "q": "¿Pueden participar en nuestro programa, empresa o colegio?",
+          "a": "Contanos la idea por correo a info@bocalanargentina.org y lo vemos.",
+          "link": {
+            "label": "Escribirnos",
+            "url": "/contacto/"
+          }
+        }
+      ]
+    }
+  ]
+}

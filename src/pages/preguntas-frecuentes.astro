@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import data from '../data/faq.json';
+---
+<Base title={`${data.title} | Bocalán Argentina`} description="Respuestas sobre perros de asistencia, terapias, cursos, voluntariado y donaciones.">
+  <PageHead title={data.title} text={data.intro}><a class="button" href="/contacto/">Escribirnos</a></PageHead>
+  <div class="wrap topics">
+    {data.groups.map((group) => (
+      <section class="topic">
+        <h2>{group.title}</h2>
+        <div class="faq">
+          {group.items.map((item) => (
+            <details>
+              <summary>{item.q}</summary>
+              <p>{item.a}</p>
+              {'link' in item && item.link && <a href={item.link.url}>{item.link.label}</a>}
+            </details>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>
