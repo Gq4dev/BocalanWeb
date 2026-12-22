@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
+import VideoList from '../components/VideoList.astro';
+import channel from '../data/videos.json';
+import { channelVideos } from '../videos';
 import data from '../data/news.json';
 import { size } from '../images';
 const { title, intro, articles, videosTitle, videos } = data;
@@ -18,38 +21,19 @@ const { title, intro, articles, videosTitle, videos } = data;
       </li>
     ))}
   </ul>
-  <section class="videos">
+  <section class="videos" id="videos">
+    <div class="wrap">
+      <div class="videos-head">
+        <h2>{channel.title}</h2>
+        <a class="button" href={channel.channel.url}>{channel.channel.label}</a>
+      </div>
+      <VideoList videos={channelVideos} />
+    </div>
+  </section>
+  <section class="tv">
     <div class="wrap">
       <h2>{videosTitle}</h2>
-      <ul class="news">
-        {videos.map((video) => (
-          <li>
-            <a href={`https://www.youtube.com/watch?v=${video.id}`} data-video={video.id}>
-              <span class="thumb"><img src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`} width="480" height="360" alt="" loading="lazy" /><span class="play" aria-hidden="true"></span></span>
-              <h3>{video.title}</h3>
-              <small>Video de {video.source}</small>
-            </a>
-          </li>
-        ))}
-      </ul>
+      <VideoList videos={videos} />
     </div>
   </section>
 </Base>
-<script>
-  // The player only loads when someone asks for it. Without JavaScript the link opens YouTube.
-  document.querySelectorAll<HTMLAnchorElement>('[data-video]').forEach((link) =>
-    link.addEventListener('click', (event) => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey) return;
-      event.preventDefault();
-      const frame = document.createElement('iframe');
-      frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.video}?autoplay=1`;
-      frame.title = link.querySelector('h3')!.textContent!;
-      frame.allow = 'autoplay; encrypted-media; picture-in-picture';
-      frame.allowFullscreen = true;
-      const item = document.createElement('div');
-      item.append(frame, ...[...link.children].slice(1));
-      link.replaceWith(item);
-      frame.focus();
-    }),
-  );
-</script>

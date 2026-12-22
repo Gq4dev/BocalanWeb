@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Badge from '../components/Badge.astro';
+import VideoList from '../components/VideoList.astro';
+import channel from '../data/videos.json';
+import { homeVideos } from '../videos';
 import home from '../data/home.json';
 import { size } from '../images';
 
@@ -77,6 +80,11 @@ const { seo, hero, needs, paths, stories, about, help, training, sponsors } = ho
         ))}
         <a class="plain" href={stories.all.url}>{stories.all.label}</a>
       </div>
+    </div>
+    <div class="home-videos">
+      <h3>{channel.homeTitle}</h3>
+      <VideoList videos={homeVideos} />
+      <a class="plain" href="/noticias/#videos">Ver más videos</a>
     </div>
   </section>
 

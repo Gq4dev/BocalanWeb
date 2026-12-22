@@ -1,0 +1,19 @@
+{
+  "channel": {
+    "id": "UC1DtjBffWhYN8TJyn8MB94w",
+    "url": "https://www.youtube.com/@BocalanArgentinaPuppySchool",
+    "label": "Ver todos en YouTube"
+  },
+  "title": "De nuestro canal",
+  "homeTitle": "Miralos en acción",
+  "home": ["O-xCJ31On3U", "xI5tfZEmZvk", "0RPm6l8fu9M"],
+  "videos": [
+    { "id": "O-xCJ31On3U", "title": "Un perro te cambia la vida: Benjamín" },
+    { "id": "xI5tfZEmZvk", "title": "Un perro te cambia la vida: Yamila" },
+    { "id": "0RPm6l8fu9M", "title": "Cuánto cuesta criar y entrenar a un perro de asistencia" },
+    { "id": "9JcZlUvSfAU", "title": "Octava entrega de perros de asistencia, 2020" },
+    { "id": "x4mQAa7Vnak", "title": "Cinco chicos con autismo recibieron a su perro de asistencia" },
+    { "id": "ihEIaNTy37s", "title": "Video institucional de Bocalán Argentina" }
+  ],
+  "hidden": ["7e9TQpZ7MJs", "vIIemuB2RSM", "TplI9TiAli4", "3p1sFIoJdDQ"]
+}
