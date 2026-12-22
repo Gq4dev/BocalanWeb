@@ -1,0 +1,85 @@
+{
+  "id": 1591,
+  "title": "Perros de asistencia judicial",
+  "program": true,
+  "elements": [
+    {
+      "id": "c484b78",
+      "type": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "d295b17",
+          "type": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "47b0eb1",
+              "type": "heading",
+              "settings": {
+                "title": "Perros de asistencia judicial",
+                "align": "center"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7053a29",
+      "type": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "76c9548",
+          "type": "column",
+          "settings": {
+            "_column_size": 50
+          },
+          "elements": [
+            {
+              "id": "b5dbf86",
+              "type": "image",
+              "settings": {
+                "image": {
+                  "src": "/images/2022/09/descarga-8-large.webp",
+                  "alt": ""
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "d5de848",
+          "type": "column",
+          "settings": {
+            "_column_size": 50,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "d4e6503",
+              "type": "text-editor",
+              "settings": {
+                "editor": "<p>A través de nuestra nueva alianza con <b>Corthouse Dogs Foundation,</b> la fundación pionera a nivel mundial en el uso de perros de asistencia en el ámbito judicial, podremos <b>aplicar el programa en forma adecuada y bajo estándares internacionales en nuestro país.</b></p>"
+              }
+            },
+            {
+              "id": "95bf353",
+              "type": "button",
+              "settings": {
+                "text": "Más info",
+                "link": {
+                  "url": "/contacto/",
+                  "external": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

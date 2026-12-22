@@ -1,0 +1,258 @@
+{
+  "id": 116,
+  "title": "Footer",
+  "elements": [
+    {
+      "id": "265842b",
+      "type": "section",
+      "settings": {
+        "height": "min-height",
+        "column_position": "stretch",
+        "background_background": "classic",
+        "shape_divider_top": "wave-brush",
+        "content_position": "middle"
+      },
+      "elements": [
+        {
+          "id": "cdaa4ae",
+          "type": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 20,
+            "content_position": "center",
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "267bf1e",
+              "type": "image",
+              "settings": {
+                "image": {
+                  "src": "/images/2022/08/logo_ADI_miembro-removebg-preview-large.webp",
+                  "alt": ""
+                },
+                "link_to": "custom",
+                "link": {
+                  "url": "https://assistancedogsinternational.org/",
+                  "external": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "b0bca02",
+          "type": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 80,
+            "content_position": "center",
+            "content_position_mobile": "center",
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "940fde8",
+              "type": "section",
+              "inner": true,
+              "settings": {
+                "content_position": "middle"
+              },
+              "elements": [
+                {
+                  "id": "b02e0fc",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 70,
+                    "_inline_size_mobile": 100,
+                    "content_position_mobile": "center",
+                    "align_mobile": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "39c939c",
+                      "type": "icon-list",
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "text": "info@bocalanargentina.org",
+                            "selected_icon": {
+                              "value": "far fa-envelope",
+                              "library": "fa-regular"
+                            },
+                            "_id": "3024369",
+                            "link": {
+                              "url": "mailto:info@bocalanargentina.org",
+                              "external": false
+                            }
+                          }
+                        ],
+                        "icon_align": "center",
+                        "icon_align_mobile": "center",
+                        "icon_self_align": "center",
+                        "_element_width": "initial"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "0e88a08",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 10,
+                    "_inline_size_mobile": 33,
+                    "content_position_mobile": "center",
+                    "align_mobile": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "ca9e223",
+                      "type": "social-icons",
+                      "settings": {
+                        "social_icon_list": [
+                          {
+                            "social_icon": {
+                              "value": "fab fa-facebook",
+                              "library": "fa-brands"
+                            },
+                            "_id": "8f72182",
+                            "link": {
+                              "url": "https://www.facebook.com/bocalanargentina",
+                              "external": true
+                            }
+                          }
+                        ],
+                        "align_mobile": "center",
+                        "_element_vertical_align_mobile": "center",
+                        "align": "right"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "e2510cf",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 9.998,
+                    "_inline_size_mobile": 33,
+                    "content_position_mobile": "center",
+                    "align_mobile": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "4e23126",
+                      "type": "social-icons",
+                      "settings": {
+                        "social_icon_list": [
+                          {
+                            "social_icon": {
+                              "value": "fab fa-twitter",
+                              "library": "fa-brands"
+                            },
+                            "_id": "a5bfd50",
+                            "link": {
+                              "url": "https://twitter.com/BocalanArg",
+                              "external": true
+                            }
+                          }
+                        ],
+                        "shape": "circle",
+                        "_element_vertical_align_mobile": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "eb7f3bc",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 10,
+                    "_inline_size_mobile": 33,
+                    "content_position_mobile": "center",
+                    "align_mobile": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "056d23c",
+                      "type": "social-icons",
+                      "settings": {
+                        "social_icon_list": [
+                          {
+                            "social_icon": {
+                              "value": "fab fa-instagram",
+                              "library": "fa-brands"
+                            },
+                            "_id": "55da64f",
+                            "link": {
+                              "url": "https://www.instagram.com/bocalanargentina/",
+                              "external": true
+                            }
+                          }
+                        ],
+                        "shape": "circle",
+                        "_element_vertical_align_mobile": "center"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "f202fae",
+              "type": "section",
+              "inner": true,
+              "settings": {
+                "content_position": "middle",
+                "layout": "full_width"
+              },
+              "elements": [
+                {
+                  "id": "ce81061",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size_mobile": 100,
+                    "content_position_mobile": "center",
+                    "align_mobile": "center",
+                    "content_position": "top"
+                  }
+                },
+                {
+                  "id": "d97bbf8",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size_mobile": 100,
+                    "content_position_mobile": "center",
+                    "align_mobile": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "9a4634f",
+                      "type": "text-editor",
+                      "settings": {
+                        "editor": "<p>Diseño &amp; Desarrollo  <a href=\"https://www.tinkalawinka.com/\">Tinka Lawinka </a></p>",
+                        "align": "right",
+                        "_element_vertical_align": "center"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

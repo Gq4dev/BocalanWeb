@@ -1,0 +1,27 @@
+---
+import { linkAttrs } from '../../lib/elements';
+const { s } = Astro.props;
+const box = s.link && s.link_click === 'box';
+const Wrapper = box ? 'a' : 'div';
+const Button = box ? 'span' : 'a';
+const Title = s.title_tag ?? 'h2';
+const animation = s.skin === 'cover' ? `elementor-animated-item--${s.content_animation ?? 'grow'}` : '';
+const item = `elementor-cta__content-item elementor-content-item ${animation}`;
+---
+<Wrapper class="elementor-cta" {...(box ? linkAttrs(s.link) : {})}>
+  {s.bg_image?.src && (
+    <div class="elementor-cta__bg-wrapper">
+      <div class="elementor-cta__bg elementor-bg" style={`background-image: url("${s.bg_image.src}")`} />
+      <div class="elementor-cta__bg-overlay" />
+    </div>
+  )}
+  <div class="elementor-cta__content">
+    {s.title && <Title class={`elementor-cta__title ${item}`} set:html={s.title} />}
+    {s.description && <div class={`elementor-cta__description ${item}`} set:html={s.description} />}
+    {s.button && (
+      <div class={`elementor-cta__button-wrapper ${item}`}>
+        <Button class={`elementor-cta__button elementor-button elementor-size-${s.button_size ?? 'sm'}`} {...(box ? {} : linkAttrs(s.link))}>{s.button}</Button>
+      </div>
+    )}
+  </div>
+</Wrapper>

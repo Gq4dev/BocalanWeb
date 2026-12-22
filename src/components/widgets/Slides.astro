@@ -1,0 +1,33 @@
+---
+import SwiperArrows from '../SwiperArrows.astro';
+import { linkAttrs } from '../../lib/elements';
+const { s } = Astro.props;
+const nav = s.navigation ?? 'both';
+---
+<div class="elementor-swiper">
+  <div class="elementor-slides-wrapper elementor-main-swiper swiper swiper-container" data-carousel data-show="1" data-loop data-autoplay={s.autoplay_speed ?? 5000}>
+    <div class="swiper-wrapper elementor-slides">
+      {s.slides.map((slide: any) => {
+        const Inner = slide.link && slide.link_click !== 'button' ? 'a' : 'div';
+        const Cta = slide.link && slide.link_click === 'button' ? 'a' : 'div';
+        return (
+          <div class={`elementor-repeater-item-${slide._id} swiper-slide`}>
+            <div class="swiper-slide-bg" />
+            {slide.background_overlay === 'yes' && <div class="elementor-background-overlay" />}
+            <Inner class="swiper-slide-inner" {...(Inner === 'a' ? linkAttrs(slide.link) : {})}>
+              <div class="swiper-slide-contents">
+                {slide.heading && <div class="elementor-slide-heading" set:html={slide.heading} />}
+                {slide.description && <div class="elementor-slide-description" set:html={slide.description} />}
+                {slide.button_text && (
+                  <Cta class={`elementor-button elementor-slide-button elementor-size-${s.button_size ?? 'sm'}`} {...(Cta === 'a' ? linkAttrs(slide.link) : {})}>{slide.button_text}</Cta>
+                )}
+              </div>
+            </Inner>
+          </div>
+        );
+      })}
+    </div>
+    {['dots', 'both'].includes(nav) && <div class="swiper-pagination" />}
+    {['arrows', 'both'].includes(nav) && <SwiperArrows />}
+  </div>
+</div>

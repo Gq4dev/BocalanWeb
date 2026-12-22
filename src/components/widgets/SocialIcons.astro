@@ -1,0 +1,18 @@
+---
+import Icon from '../Icon.astro';
+import { linkAttrs } from '../../lib/elements';
+const { s } = Astro.props;
+---
+<div class="elementor-social-icons-wrapper elementor-grid">
+  {s.social_icon_list.map((item: any) => {
+    const network = item.social_icon.value.split(' fa-')[1];
+    return (
+      <span class="elementor-grid-item">
+        <a class={`elementor-icon elementor-social-icon elementor-social-icon-${network} elementor-repeater-item-${item._id}`} {...linkAttrs(item.link)}>
+          <span class="elementor-screen-only">{network}</span>
+          <Icon name={item.social_icon.value} />
+        </a>
+      </span>
+    );
+  })}
+</div>

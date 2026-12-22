@@ -1,0 +1,116 @@
+{
+  "id": 957,
+  "title": "Preguntas frecuentes",
+  "elements": [
+    {
+      "id": "64f2255",
+      "type": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_overlay_background": "classic",
+        "height": "min-height",
+        "column_position": "stretch"
+      },
+      "elements": [
+        {
+          "id": "849f954",
+          "type": "column",
+          "settings": {
+            "_column_size": 100,
+            "content_position": "center",
+            "content_position_mobile": "center"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2ba194",
+      "type": "section",
+      "settings": {
+        "_element_id": "bajar",
+        "background_background": "classic",
+        "background_overlay_background": "classic"
+      },
+      "elements": [
+        {
+          "id": "1525e28",
+          "type": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "abcce27",
+              "type": "accordion",
+              "settings": {
+                "tabs": [
+                  {
+                    "tab_title": "¿Qué es Bocalán?",
+                    "tab_content": "<p>Somos una asociación civil argentina sin fines de lucro orientada a realizar intervenciones asistidas con animales y el entrenamiento de perros de asistencia. Nuestra sede se encuentra en la Ciudad Autónoma de Buenos Aires.</p>",
+                    "_id": "411c76d"
+                  },
+                  {
+                    "tab_title": "¿Qué es un perro de asistencia?",
+                    "tab_content": "<p>Los perros de asistencia son considerados una ayuda técnica que colabora para generar mayor autonomía en la vida de las personas con discapacidad. En Bocalán entrenamos y entregamos perros de asistencia para niños diagnosticados con CEA menores de 10 años y para personas con movilidad reducida.</p>",
+                    "_id": "9dcbfae"
+                  },
+                  {
+                    "tab_title": "A mi hijo/a le diagnosticaron TEA, ¿cómo nos pueden ayudar?",
+                    "tab_content": "<p>Escribinos a <a href=\"mailto:iaa@bocalanargentina.org\">iaa@bocalanargentina.org</a>, para que nuestros profesionales puedan asesorarte sobre las distintas terapias que brindamos en Bocalán. También podés entrar a la sección “Perros de asistencia”, dentro de “Programas”, y conocé sobre los distintos programas para aplicar a un perro de asistencia.</p>",
+                    "_id": "86679c6"
+                  },
+                  {
+                    "_id": "3ac7456",
+                    "tab_title": "¿Entrenan perros de apoyo emocional?",
+                    "tab_content": "<p>Sí. Para obtener más info nos podés escribir a <a href=\"mailto:info@bocalanargentina.org\">info@bocalanargentina.org</a><b>.</b></p>"
+                  },
+                  {
+                    "_id": "f55f075",
+                    "tab_title": "¿Qué significa que un perro sea perro de compañía?",
+                    "tab_content": "<p>Los perros de compañía son perros que conviven con una familia, que no tienen ninguna función de ayuda social. Para generar una sana convivencia entre todos los integrantes de la familia, brindamos clases individuales y personalizadas, para mejorar el vínculo entre la familia y el nuevo integrante. Para obtener más información escribinos a <a href=\"mailto:info@bocalanargentina.org\">info@bocalanargentina.org</a> .</p>"
+                  },
+                  {
+                    "_id": "23bf362",
+                    "tab_title": "¿Dan cursos?",
+                    "tab_content": "<p>Sí, brindamos cursos para aquellos interesados en formarse en el ámbito del entrenamiento de Perros de Asistencia y cursos para quienes quieren convertirse en técnicos o expertos en Intervenciones Asistidas con Animales. Ingresá a la sección “Capacitate” y conocé más sobre cada uno.</p>"
+                  },
+                  {
+                    "_id": "a07a8f6",
+                    "tab_title": "Quisiera saber si hacen entrenamiento, para que mi perro sea perro de asistencia.",
+                    "tab_content": "<p>En Bocalán Argentina entrenamos a nuestros perros de asistencia desde cachorros, ellos son seleccionados y entrenados por nuestro equipo de profesionales. No entrenamos perros particulares como perros de asistencia, sólo entrenamos a nuestros propios perros.</p>"
+                  },
+                  {
+                    "_id": "e5c7b99",
+                    "tab_title": "¿Qué es una familia de socialización?",
+                    "tab_content": "<p>Son familias que reciben a los cachorros durante el periodo de educación y socialización. El objetivo es cuidar del cachorro, llevarlo en sus actividades a nuestro centro en Villa Luro y acompañarlo en su periodo de capacitación. Para conocer más ingresá a la sección “Familias de socialización”, dentro de “Colaborá”.</p>"
+                  },
+                  {
+                    "_id": "f229cd6",
+                    "tab_title": "Me interesa hacer voluntariado. Podrían darme más información de como es?",
+                    "tab_content": "<p>Escribinos a nuestro mail <a href=\"mailto:voluntarios@bocalanargentina.org\">voluntarios@bocalanargentina.org</a> para que podamos contarte cómo participar.</p>"
+                  },
+                  {
+                    "_id": "5292749",
+                    "tab_title": "¡Hola! Nos encantaría que Bocalan participe en nuestro programa/empresa/colegio.",
+                    "tab_content": "<p>Para que podamos conocer más acerca de la iniciativa que están planificando por favor escribinos vía email a <a href=\"mailto:info@bocalanargentina.org\">info@bocalanargentina.org</a>.</p>"
+                  },
+                  {
+                    "_id": "6d67cbc",
+                    "tab_title": "¿En qué consiste la terapia asistida o TAA?",
+                    "tab_content": "<p>Es una actividad tiene como fin mejorar la calidad de vida, la habilitación o rehabilitación de las personas que lo necesitan, a través de la interacción con animales, en un ambiente diseñado y controlado por profesionales del área. Para más información ingresá a la sección “Intervenciones Asistidas con Animales”, dentro de “Programas”, o escribinos vía email a <a href=\"mailto:iaa@bocalanargentina.org\">iaa@bocalanargentina.org</a>. </p>"
+                  },
+                  {
+                    "_id": "c2b59de",
+                    "tab_title": "Quiero donar dinero, ¿cómo puedo hacerlo?",
+                    "tab_content": "<p>Tu colaboración es vital para que podamos continuar con nuestra labor en la comunidad. Para donar dinero debes ingresar al siguiente link: <a href=\"https://donaronline.org/bocalan/perros-que-dan-calidad-de-vida\">https://donaronline.org/bocalan/perros-que-dan-calidad-de-vida</a>. Gracias!</p>"
+                  }
+                ],
+                "faq_schema": "yes"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

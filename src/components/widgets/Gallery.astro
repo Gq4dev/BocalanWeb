@@ -1,0 +1,7 @@
+---
+import { imageSize } from '../../lib/elements';
+const { s } = Astro.props;
+---
+<div class="gallery-grid" style={`--columns: ${s.columns ?? 4}`}>
+  {s.gallery.map((image: any) => <img src={image.src} alt="" {...imageSize(image.src)} loading="lazy" decoding="async" />)}
+</div>

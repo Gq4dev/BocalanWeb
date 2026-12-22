@@ -1,0 +1,26 @@
+---
+import SwiperArrows from '../SwiperArrows.astro';
+import { imageSize } from '../../lib/elements';
+const { s } = Astro.props;
+const slides = s.carousel ?? [];
+const nav = s.navigation ?? 'both';
+const show = Number(s.slides_to_show ?? 3);
+---
+<div
+  class="elementor-image-carousel-wrapper swiper"
+  data-carousel
+  data-show={show}
+  data-autoplay={s.autoplay === 'no' ? undefined : (s.autoplay_speed ?? 5000)}
+  data-loop={s.infinite === 'no' ? undefined : ''}
+  data-space={show > 1 ? (s.image_spacing_custom ?? 20) : 0}
+>
+  <div class:list={['elementor-image-carousel swiper-wrapper', s.image_stretch === 'yes' && 'swiper-image-stretch']}>
+    {slides.map((slide: any) => (
+      <div class="swiper-slide"><figure class="swiper-slide-inner">
+        <img class="swiper-slide-image" src={slide.src} alt="" {...imageSize(slide.src)} loading="lazy" decoding="async" />
+      </figure></div>
+    ))}
+  </div>
+  {slides.length > 1 && ['arrows', 'both'].includes(nav) && <SwiperArrows />}
+  {slides.length > 1 && ['dots', 'both'].includes(nav) && <div class="swiper-pagination" />}
+</div>

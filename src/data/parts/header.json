@@ -1,0 +1,78 @@
+{
+  "id": 10,
+  "title": "Header",
+  "elements": [
+    {
+      "id": "756eec6",
+      "type": "section",
+      "settings": {
+        "height": "min-height",
+        "sticky": "top",
+        "sticky_effects_offset": 100,
+        "background_background": "classic",
+        "column_position": "stretch",
+        "layout": "full_width",
+        "gap": "no"
+      },
+      "elements": [
+        {
+          "id": "7ac5958",
+          "type": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 15,
+            "_inline_size_mobile": 70,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "e9d62b2",
+              "type": "image",
+              "settings": {
+                "image": {
+                  "src": "/images/2022/08/mca_bocalan_fdo_osc_1-large.webp",
+                  "alt": ""
+                },
+                "caption_source": "custom",
+                "link_to": "custom",
+                "caption_align": "center",
+                "align_mobile": "left",
+                "link": {
+                  "url": "/",
+                  "external": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "d97c213",
+          "type": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 85,
+            "_inline_size_mobile": 30,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "a0f4e5d",
+              "type": "nav-menu",
+              "settings": {
+                "menu": "menu-principal",
+                "align_items": "center",
+                "pointer": "none",
+                "full_width": "stretch",
+                "text_align": "center",
+                "submenu_icon": {
+                  "value": "fas fa-plus",
+                  "library": "fa-solid"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

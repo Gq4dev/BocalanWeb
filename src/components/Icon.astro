@@ -1,0 +1,9 @@
+---
+import icons from '../data/icons.json';
+interface Props { name: string; class?: string }
+const { name, class: className } = Astro.props;
+const icon = (icons as Record<string, any>)[name];
+if (!icon) throw new Error(`Unknown icon: ${name}`);
+const [width, height, path] = icon;
+---
+<svg class:list={['icon', className]} viewBox={`0 0 ${width} ${height}`} fill="currentColor" aria-hidden="true"><path d={path} /></svg>

@@ -1,0 +1,36 @@
+.elementor-957 .elementor-element.elementor-element-64f2255 > .elementor-container{max-width:800px;min-height:80vh;}
+.elementor-957 .elementor-element.elementor-element-64f2255:not(.elementor-motion-effects-element-type-background), .elementor-957 .elementor-element.elementor-element-64f2255 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-image:url("/images/2022/12/Preguntas-Frecuentes.webp");background-position:center center;background-repeat:no-repeat;background-size:cover;}
+.elementor-957 .elementor-element.elementor-element-64f2255 > .elementor-background-overlay{background-color:#000000;opacity:0.3;transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}
+.elementor-957 .elementor-element.elementor-element-64f2255{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;margin-top:-14%;margin-bottom:0%;padding:0px 0px 0px 0px;}
+.elementor-bc-flex-widget .elementor-957 .elementor-element.elementor-element-849f954.elementor-column .elementor-widget-wrap{align-items:center;}
+.elementor-957 .elementor-element.elementor-element-849f954.elementor-column.elementor-element[data-element_type="column"] > .elementor-widget-wrap.elementor-element-populated{align-content:center;align-items:center;}
+.elementor-957 .elementor-element.elementor-element-849f954 > .elementor-element-populated{margin:0px 0px 0px 0px;--e-column-margin-right:0px;--e-column-margin-left:0px;padding:0px 0px 0px 0px;}
+.elementor-957 .elementor-element.elementor-element-c2ba194:not(.elementor-motion-effects-element-type-background), .elementor-957 .elementor-element.elementor-element-c2ba194 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-image:url("/images/2022/09/My-project-1-1-1.webp");}
+.elementor-957 .elementor-element.elementor-element-c2ba194 > .elementor-background-overlay{background-color:#FFFFFF;opacity:0.68;transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}
+.elementor-957 .elementor-element.elementor-element-c2ba194{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;margin-top:5%;margin-bottom:0%;padding:0px 0px 0px 0px;}
+.elementor-957 .elementor-element.elementor-element-abcce27 .elementor-accordion-item{border-width:0px;}
+.elementor-957 .elementor-element.elementor-element-abcce27 .elementor-accordion-item .elementor-tab-content{border-width:0px;}
+.elementor-957 .elementor-element.elementor-element-abcce27 .elementor-accordion-item .elementor-tab-title.elementor-active{border-width:0px;}
+.elementor-957 .elementor-element.elementor-element-abcce27 .elementor-accordion-icon, .elementor-957 .elementor-element.elementor-element-abcce27 .elementor-accordion-title{color:#000000;}
+.elementor-957 .elementor-element.elementor-element-abcce27 .elementor-accordion-icon svg{fill:#000000;}
+.elementor-957 .elementor-element.elementor-element-abcce27 .elementor-accordion-title{font-family:"Ubuntu", Sans-serif;font-size:1.3em;}
+.elementor-957 .elementor-element.elementor-element-abcce27 .elementor-tab-title{padding:30px 0px 30px 0px;}
+.elementor-957 .elementor-element.elementor-element-abcce27 .elementor-accordion-icon.elementor-accordion-icon-left{margin-right:12px;}
+.elementor-957 .elementor-element.elementor-element-abcce27 .elementor-accordion-icon.elementor-accordion-icon-right{margin-left:12px;}
+.elementor-957 .elementor-element.elementor-element-abcce27 .elementor-tab-content{font-family:"Ubuntu", Sans-serif;}
+body.elementor-page-957:not(.elementor-motion-effects-element-type-background), body.elementor-page-957 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#FFFFFF;}
+@media(max-width:1024px){.elementor-957 .elementor-element.elementor-element-64f2255{padding:100px 50px 100px 50px;}
+}
+@media(max-width:767px){.elementor-957 .elementor-element.elementor-element-64f2255 > .elementor-container{min-height:78vh;}
+.elementor-957 .elementor-element.elementor-element-64f2255{margin-top:0px;margin-bottom:0px;padding:0px 20px 0px 20px;}
+.elementor-bc-flex-widget .elementor-957 .elementor-element.elementor-element-849f954.elementor-column .elementor-widget-wrap{align-items:center;}
+.elementor-957 .elementor-element.elementor-element-849f954.elementor-column.elementor-element[data-element_type="column"] > .elementor-widget-wrap.elementor-element-populated{align-content:center;align-items:center;}
+}
+.elementor-accordion .elementor-accordion-item {
+    border-bottom: 1px solid black;
+}
+/* End custom CSS */
+.elementor-accordion .elementor-accordion-item {
+    border-bottom: 1px solid black
+}
+/* End custom CSS */

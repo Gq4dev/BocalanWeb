@@ -1,0 +1,243 @@
+{
+  "id": 8,
+  "title": "Contacto",
+  "elements": [
+    {
+      "id": "3906703",
+      "type": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_overlay_background": "classic",
+        "height": "min-height"
+      },
+      "elements": [
+        {
+          "id": "24c9f1f",
+          "type": "column",
+          "settings": {
+            "_column_size": 100,
+            "content_position": "center"
+          }
+        }
+      ]
+    },
+    {
+      "id": "34cbd81",
+      "type": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "1dfb88a",
+          "type": "column",
+          "settings": {
+            "_column_size": 66,
+            "_inline_size": 54.332,
+            "_inline_size_tablet": 55
+          },
+          "elements": [
+            {
+              "id": "0d4aca1",
+              "type": "heading",
+              "settings": {
+                "title": " estamos listos",
+                "align": "left",
+                "align_mobile": "left"
+              }
+            },
+            {
+              "id": "0eb672d",
+              "type": "heading",
+              "settings": {
+                "title": "¡Hablemos!",
+                "align": "left",
+                "align_mobile": "left"
+              }
+            },
+            {
+              "id": "700b80a",
+              "type": "form",
+              "settings": {
+                "form_name": "FORMULARIO CONTACTO",
+                "form_fields": [
+                  {
+                    "custom_id": "name",
+                    "field_label": "Tu nombre",
+                    "placeholder": "Tu nombre",
+                    "_id": "c793ab7"
+                  },
+                  {
+                    "custom_id": "field_8219a89",
+                    "field_type": "select",
+                    "field_label": "Contanos qué te interesa",
+                    "placeholder": "Tu nombre",
+                    "field_options": "Intervenciones asistidas con animales\nPerros de soporte emocional \nPerros de asistencia jurídica\nEntrenamiento de mascotas\nPerros de familia\nTécnico y experto en intervenciones asistidas con animales\nCurso de entrenamiento de perros de asistencia \nPostularse para familias de socialización \nOtro",
+                    "_id": "8219a89"
+                  },
+                  {
+                    "custom_id": "email",
+                    "field_type": "email",
+                    "required": "true",
+                    "field_label": "Email",
+                    "placeholder": "Email",
+                    "_id": "2072412"
+                  },
+                  {
+                    "custom_id": "message",
+                    "field_type": "textarea",
+                    "field_label": "Mensaje",
+                    "placeholder": "Mensaje",
+                    "_id": "ed2c601"
+                  }
+                ],
+                "mark_required": "yes",
+                "step_next_label": "Next",
+                "step_previous_label": "Previous",
+                "button_text": "Enviar",
+                "success_message": "The form was sent successfully.",
+                "error_message": "An error occurred.",
+                "required_field_message": "This field is required.",
+                "invalid_message": "There&#039;s something wrong. The form is invalid.",
+                "button_align": "start"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2c2b69c",
+          "type": "column",
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 45,
+            "space_between_widgets": 30
+          },
+          "elements": [
+            {
+              "id": "48dc1a0",
+              "type": "heading",
+              "settings": {
+                "title": "Informacion de contacto",
+                "align": "left",
+                "align_mobile": "left"
+              }
+            },
+            {
+              "id": "17a9ff6",
+              "type": "icon-list",
+              "settings": {
+                "icon_list": [
+                  {
+                    "text": "info@bocalanargentina.org",
+                    "selected_icon": {
+                      "value": "far fa-envelope",
+                      "library": "fa-regular"
+                    },
+                    "_id": "3024369",
+                    "link": {
+                      "url": "mailto:info@bocalanargentina.org",
+                      "external": false
+                    }
+                  }
+                ],
+                "icon_align": "left",
+                "icon_align_mobile": "left",
+                "icon_self_align": "center"
+              }
+            },
+            {
+              "id": "d82cf08",
+              "type": "heading",
+              "settings": {
+                "title": "Seguinos en nuestras redes",
+                "align": "left",
+                "align_mobile": "left",
+                "header_size": "h5"
+              }
+            },
+            {
+              "id": "1c1b26e",
+              "type": "section",
+              "inner": true,
+              "settings": {
+                "content_position": "middle"
+              },
+              "elements": [
+                {
+                  "id": "a748db5",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 100
+                  },
+                  "elements": [
+                    {
+                      "id": "8da3558",
+                      "type": "social-icons",
+                      "settings": {
+                        "social_icon_list": [
+                          {
+                            "social_icon": {
+                              "value": "fab fa-facebook",
+                              "library": "fa-brands"
+                            },
+                            "_id": "8f72182",
+                            "link": {
+                              "url": "https://www.facebook.com/bocalanargentina",
+                              "external": true
+                            }
+                          }
+                        ],
+                        "_element_width": "initial"
+                      }
+                    },
+                    {
+                      "id": "267bea5",
+                      "type": "social-icons",
+                      "settings": {
+                        "social_icon_list": [
+                          {
+                            "social_icon": {
+                              "value": "fab fa-instagram",
+                              "library": "fa-brands"
+                            },
+                            "_id": "55da64f",
+                            "link": {
+                              "url": "https://www.instagram.com/bocalanargentina/",
+                              "external": true
+                            }
+                          }
+                        ],
+                        "_element_width": "initial",
+                        "shape": "circle"
+                      }
+                    },
+                    {
+                      "id": "435253e",
+                      "type": "social-icons",
+                      "settings": {
+                        "social_icon_list": [
+                          {
+                            "social_icon": {
+                              "value": "fab fa-twitter",
+                              "library": "fa-brands"
+                            },
+                            "_id": "a5bfd50",
+                            "link": {
+                              "url": "https://twitter.com/BocalanArg",
+                              "external": true
+                            }
+                          }
+                        ],
+                        "_element_width": "initial",
+                        "shape": "circle"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

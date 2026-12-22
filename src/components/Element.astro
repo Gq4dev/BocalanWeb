@@ -1,0 +1,78 @@
+---
+import type { ElementNode } from '../lib/elements';
+import { widgetClasses } from '../lib/elements';
+import curve from '../assets/curve-asymmetrical.svg?raw';
+import waveBrush from '../assets/wave-brush.svg?raw';
+import Heading from './widgets/Heading.astro';
+import TextEditor from './widgets/TextEditor.astro';
+import Button from './widgets/Button.astro';
+import Divider from './widgets/Divider.astro';
+import Image from './widgets/Image.astro';
+import ImageBox from './widgets/ImageBox.astro';
+import ImageCarousel from './widgets/ImageCarousel.astro';
+import Slides from './widgets/Slides.astro';
+import CallToAction from './widgets/CallToAction.astro';
+import AuthorBox from './widgets/AuthorBox.astro';
+import IconWidget from './widgets/IconWidget.astro';
+import IconList from './widgets/IconList.astro';
+import SocialIcons from './widgets/SocialIcons.astro';
+import Accordion from './widgets/Accordion.astro';
+import Video from './widgets/Video.astro';
+import Gallery from './widgets/Gallery.astro';
+import Form from './widgets/Form.astro';
+import NavMenu from './widgets/NavMenu.astro';
+
+interface Props { node: ElementNode }
+const { node } = Astro.props;
+const { id, type, inner, settings: s, elements = [] } = node;
+
+const widgets: Record<string, any> = {
+  heading: Heading, 'text-editor': TextEditor, button: Button, divider: Divider, image: Image,
+  'image-box': ImageBox, 'image-carousel': ImageCarousel, slides: Slides, 'call-to-action': CallToAction,
+  'author-box': AuthorBox, icon: IconWidget, 'icon-list': IconList, 'social-icons': SocialIcons,
+  accordion: Accordion, video: Video, gallery: Gallery, form: Form, 'nav-menu': NavMenu,
+};
+const shapes: Record<string, string> = { 'curve-asymmetrical': curve, 'wave-brush': waveBrush };
+const Widget = widgets[type];
+if (type !== 'section' && type !== 'column' && !Widget) throw new Error(`Unknown widget: ${type}`);
+
+const level = inner ? 'inner' : 'top';
+const base = `elementor-element elementor-element-${id}`;
+const height = s.height ?? 'default';
+---
+{type === 'section' && (
+  <section
+    id={s._element_id}
+    data-element_type="section"
+    class:list={[
+      'elementor-section', `elementor-${level}-section`, base,
+      `elementor-section-${s.layout ?? 'boxed'}`,
+      `elementor-section-height-${inner ? (s.height_inner ?? height) : height}`,
+      height !== 'default' && `elementor-section-items-${s.column_position ?? 'middle'}`,
+      s.content_position && `elementor-section-content-${s.content_position}`,
+      s.reverse_order_mobile && 'elementor-reverse-mobile',
+      s.sticky && 'site-header',
+    ]}
+  >
+    {s.background_overlay_background && <div class="elementor-background-overlay" />}
+    {['top', 'bottom'].map((side) => s[`shape_divider_${side}`] && (
+      <div class={`elementor-shape elementor-shape-${side}`} data-negative="false" aria-hidden="true" set:html={shapes[s[`shape_divider_${side}`]]} />
+    ))}
+    <div class={`elementor-container elementor-column-gap-${s.gap ?? 'default'}`}>
+      {elements.map((child) => <Astro.self node={child} />)}
+    </div>
+  </section>
+)}
+{type === 'column' && (
+  <div id={s._element_id} data-element_type="column" class={`elementor-column elementor-col-${s._column_size} elementor-${level}-column ${base}`}>
+    <div class:list={['elementor-widget-wrap', elements.length > 0 && 'elementor-element-populated']}>
+      {s.background_overlay_background && <div class="elementor-background-overlay" />}
+      {elements.map((child) => <Astro.self node={child} />)}
+    </div>
+  </div>
+)}
+{Widget && (
+  <div id={s._element_id} data-element_type="widget" class:list={[base, widgetClasses(type, s), 'elementor-widget', `elementor-widget-${type}`]}>
+    <div class="elementor-widget-container"><Widget s={s} id={id} /></div>
+  </div>
+)}

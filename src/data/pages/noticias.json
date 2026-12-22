@@ -1,0 +1,378 @@
+{
+  "id": 918,
+  "title": "Noticias",
+  "elements": [
+    {
+      "id": "1ec8ec8",
+      "type": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_overlay_background": "classic",
+        "height": "min-height",
+        "column_position": "stretch"
+      },
+      "elements": [
+        {
+          "id": "5061fb3",
+          "type": "column",
+          "settings": {
+            "_column_size": 100,
+            "content_position": "center",
+            "content_position_mobile": "center"
+          },
+          "elements": [
+            {
+              "id": "ac5869c",
+              "type": "heading",
+              "settings": {
+                "title": "Noticias",
+                "header_size": "h1",
+                "align": "center"
+              }
+            },
+            {
+              "id": "95f32cd",
+              "type": "icon",
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-arrow-down",
+                  "library": "fa-solid"
+                },
+                "hover_animation": "pulse",
+                "link": {
+                  "url": "#bajar",
+                  "external": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed67cda",
+      "type": "section",
+      "settings": {
+        "_element_id": "bajar"
+      },
+      "elements": [
+        {
+          "id": "78625a4",
+          "type": "column",
+          "settings": {
+            "_column_size": 33
+          },
+          "elements": [
+            {
+              "id": "32a87aa",
+              "type": "call-to-action",
+              "settings": {
+                "bg_image": {
+                  "src": "/images/2022/09/6LAE4EUYWZC27IMCMP7OQJ7WHQ-large.webp",
+                  "alt": ""
+                },
+                "title": "encuentro Alejandro y Ainda.",
+                "description": "Infobae \n<br>\nAgosto 2022",
+                "link_click": "box",
+                "link": {
+                  "url": "https://www.infobae.com/sociedad/2020/08/19/el-emotivo-reencuentro-de-un-nino-con-autismo-y-su-perra-de-asistencia-separados-por-la-pandemia/",
+                  "external": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "9f5c5da",
+          "type": "column",
+          "settings": {
+            "_column_size": 33
+          },
+          "elements": [
+            {
+              "id": "44f9bbd",
+              "type": "call-to-action",
+              "settings": {
+                "bg_image": {
+                  "src": "/images/2022/09/4BW7RGEO5BBKJEYTWP3RBL7NDQ-large.webp",
+                  "alt": ""
+                },
+                "title": "encuentro Alejandro y Ainda.",
+                "description": "CNN español\n<br>\nAgosto 2022",
+                "link_click": "box",
+                "link": {
+                  "url": "https://www.facebook.com/CNNee/videos/331427621392036/?extid=Zg7xqRPtlnyaDHiL",
+                  "external": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "0fe8b39",
+          "type": "column",
+          "settings": {
+            "_column_size": 33
+          },
+          "elements": [
+            {
+              "id": "d22f5a6",
+              "type": "call-to-action",
+              "settings": {
+                "bg_image": {
+                  "src": "/images/2022/09/nico-y-volta-tres-anos___PqQ-YEfz0_720x0__1-large.webp",
+                  "alt": ""
+                },
+                "title": "La nueva vida de un grupo de niños con autismo que recibieron perros de compañía.",
+                "description": "Infobae \n<br>\nAgosto 2022",
+                "link_click": "box",
+                "link": {
+                  "url": "https://www.clarin.com/sociedad/nueva-vida-grupo-ninos-autismo-recibieron-perros-compania-pasar-dias_0_O6zg59Pai.html",
+                  "external": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd47570",
+      "type": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "c070c6e",
+          "type": "column",
+          "settings": {
+            "_column_size": 33
+          },
+          "elements": [
+            {
+              "id": "10ac021",
+              "type": "call-to-action",
+              "settings": {
+                "bg_image": {
+                  "src": "/images/2022/09/2MAQ3RMUCFGD3KVJFSRM3JY5HQ-large.webp",
+                  "alt": ""
+                },
+                "title": "Torino y Gaita: ayudan a abuelos.",
+                "description": "La Nación\n<br>\nJulio 2019",
+                "link_click": "box",
+                "link": {
+                  "url": "https://www.lanacion.com.ar/buenos-aires/los-perros-que-visitan-geriatricos-y-hospitales-para-ayudar-en-los-tratamientos-nid2272368/",
+                  "external": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "47952d2",
+          "type": "column",
+          "settings": {
+            "_column_size": 33
+          },
+          "elements": [
+            {
+              "id": "b718d3c",
+              "type": "call-to-action",
+              "settings": {
+                "bg_image": {
+                  "src": "/images/2022/09/5cd6e2e94c11c_900-large.webp",
+                  "alt": ""
+                },
+                "title": "Juan, niño con autismo, mejora su calidad de vida con Harley.",
+                "description": "Télam \n<br>\nMayo 2019",
+                "link_click": "box",
+                "link": {
+                  "url": "https://www.facebook.com/CNNee/videos/331427621392036/?extid=Zg7xqRPtlnyaDHiL",
+                  "external": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "5400ab4",
+          "type": "column",
+          "settings": {
+            "_column_size": 33
+          },
+          "elements": [
+            {
+              "id": "8e2a62d",
+              "type": "call-to-action",
+              "settings": {
+                "bg_image": {
+                  "src": "/images/2022/09/Juan-autismo-1-large.webp",
+                  "alt": ""
+                },
+                "title": "Juan y Harley.",
+                "description": "Infobae \n<br>\nJulio 2019",
+                "link_click": "box",
+                "link": {
+                  "url": "https://www.infobae.com/sociedad/2019/07/05/juan-y-harley-la-conmovedora-historia-de-un-nene-con-autismo-y-su-perra-que-le-cambio-la-vida/",
+                  "external": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4ba2be",
+      "type": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "4ab3a17",
+          "type": "column",
+          "settings": {
+            "_column_size": 33
+          },
+          "elements": [
+            {
+              "id": "fe6bcc0",
+              "type": "call-to-action",
+              "settings": {
+                "bg_image": {
+                  "src": "/images/2022/09/Bocalan-1170x780-1.webp",
+                  "alt": ""
+                },
+                "bg_image_size": "full",
+                "title": "Compañeros para la vida.",
+                "description": "Revista vida\n<br>\nJulio 2019",
+                "link_click": "box",
+                "link": {
+                  "url": "http://www.fundacionnoble.org.ar/calendario/calendarios/companeros-para-la-vida/",
+                  "external": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "36d9cb0",
+          "type": "column",
+          "settings": {
+            "_column_size": 33
+          },
+          "elements": [
+            {
+              "id": "0db48b8",
+              "type": "call-to-action",
+              "settings": {
+                "bg_image": {
+                  "src": "/images/2022/09/JF67IOLIHZEHZJRLENQNR6I4NY-large.webp",
+                  "alt": ""
+                },
+                "title": "Día mundial del autismo.",
+                "description": "\nInfobae\n<br>\nAbril 2022",
+                "link_click": "box",
+                "link": {
+                  "url": "https://www.infobae.com/america/perrosygatos/2022/04/01/terapia-asistida-con-perros-el-amor-canino-tiene-mucho-para-aportar-en-el-trastornos-del-espectro-autista/",
+                  "external": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "1c7ed64",
+          "type": "column",
+          "settings": {
+            "_column_size": 33
+          },
+          "elements": [
+            {
+              "id": "f20865c",
+              "type": "call-to-action",
+              "settings": {
+                "bg_image": {
+                  "src": "/images/2022/08/Copia-de-D75A7912-1-1-large.webp",
+                  "alt": ""
+                },
+                "title": "Día mundial del autismo.",
+                "description": "Ámbito Financiero\n<br>\nAbril 2022",
+                "link_click": "box",
+                "link": {
+                  "url": "https://www.ambito.com/salud/autismo/dia-mundial-del-como-un-nino-puede-acceder-tener-un-perro-asistencia-n5407100",
+                  "external": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab738e4",
+      "type": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "cf5515c",
+          "type": "column",
+          "settings": {
+            "_column_size": 33
+          },
+          "elements": [
+            {
+              "id": "05e6f0c",
+              "type": "call-to-action",
+              "settings": {
+                "bg_image": {
+                  "src": "/images/2022/08/IAA2.webp",
+                  "alt": ""
+                },
+                "bg_image_size": "full",
+                "title": "El rol que cumplen los animales en el hogar.",
+                "description": "Oh My Dog Magazine\n<br>\nAbril 2022",
+                "link_click": "box",
+                "link": {
+                  "url": "http://ohmydogmagazine.com.ar/2022/04/26/dia-del-animal-en-argentina-el-lugar-que-ocupan-en-los-hogares/",
+                  "external": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "5e6b7b2",
+          "type": "column",
+          "settings": {
+            "_column_size": 33
+          },
+          "elements": [
+            {
+              "id": "9112a59",
+              "type": "call-to-action",
+              "settings": {
+                "bg_image": {
+                  "src": "/images/2022/09/w2_ux-large.webp",
+                  "alt": ""
+                },
+                "title": "Entrenamiento IAABC.",
+                "description": "VET Comunicaciones\n<br>\njunio 2022",
+                "link_click": "box",
+                "link": {
+                  "url": "https://www.infobae.com/america/perrosygatos/2022/04/01/terapia-asistida-con-perros-el-amor-canino-tiene-mucho-para-aportar-en-el-trastornos-del-espectro-autista/",
+                  "external": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "e9dddc4",
+          "type": "column",
+          "settings": {
+            "_column_size": 33
+          }
+        }
+      ]
+    }
+  ]
+}

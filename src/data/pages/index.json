@@ -1,0 +1,638 @@
+{
+  "id": 4,
+  "title": "Inicio",
+  "elements": [
+    {
+      "id": "4e1dba8",
+      "type": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "height": "min-height"
+      },
+      "elements": [
+        {
+          "id": "60d03f4f",
+          "type": "column",
+          "settings": {
+            "_column_size": 100,
+            "background_background": "classic"
+          },
+          "elements": [
+            {
+              "id": "74e2d9cb",
+              "type": "slides",
+              "settings": {
+                "slides": [
+                  {
+                    "heading": "Bocalán argentina",
+                    "description": "Entrenamiento de Perros de Asistencia",
+                    "_id": "77dbbd4",
+                    "custom_style": "yes",
+                    "horizontal_position": "left",
+                    "vertical_position": "middle",
+                    "background_overlay": "yes",
+                    "link": {
+                      "url": "/capacitacion/#asistnecia",
+                      "external": false
+                    },
+                    "link_click": "button"
+                  },
+                  {
+                    "heading": "Bocalán Argentina",
+                    "description": "Intervenciones asistidas con animales",
+                    "button_text": "Saber más",
+                    "custom_style": "yes",
+                    "horizontal_position": "left",
+                    "vertical_position": "middle",
+                    "background_overlay": "yes",
+                    "_id": "9397af6",
+                    "link": {
+                      "url": "/colabora/#familia",
+                      "external": false
+                    }
+                  },
+                  {
+                    "heading": "Quiero donar",
+                    "description": "Con tu ayuda estás colaborando con la crianza y entrenamiento de nuestros Perros de Asistencia",
+                    "button_text": "Doná",
+                    "custom_style": "yes",
+                    "horizontal_position": "left",
+                    "vertical_position": "middle",
+                    "background_overlay": "yes",
+                    "_id": "ed52518",
+                    "link": {
+                      "url": "https://donaronline.org/bocalan/perros-que-dan-calidad-de-vida",
+                      "external": true
+                    },
+                    "link_click": "button"
+                  },
+                  {
+                    "heading": "Assistance Dogs International",
+                    "description": "Bocalán Argentina es la única institución certificada de Latinoamérica por la Asociación Internacional de Perros de Asistencia.",
+                    "button_text": "Saber más",
+                    "horizontal_position": "left",
+                    "vertical_position": "middle",
+                    "background_overlay": "yes",
+                    "_id": "2ece65d",
+                    "link": {
+                      "url": "https://assistancedogsinternational.org/",
+                      "external": true
+                    },
+                    "text_align": "center"
+                  },
+                  {
+                    "heading": "Sumate a la Familia de Bocalán",
+                    "description": "Se parte del equipo de voluntarios o postúlate como familia de socialización.",
+                    "button_text": "Saber más",
+                    "custom_style": "yes",
+                    "horizontal_position": "left",
+                    "vertical_position": "middle",
+                    "background_overlay": "yes",
+                    "_id": "53895db",
+                    "link": {
+                      "url": "/colabora/#familia",
+                      "external": false
+                    }
+                  }
+                ],
+                "navigation": "dots",
+                "slides_horizontal_position": "left",
+                "slides_text_align": "left",
+                "autoplay_speed": 2500,
+                "transition_speed": 1500
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5621d320",
+      "type": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_overlay_background": "classic",
+        "background_overlay_image": {
+          "src": "/images/2023/01/Diseno-sin-titulo-1.webp",
+          "alt": ""
+        },
+        "background_overlay_position": "center right",
+        "background_overlay_size": "contain"
+      },
+      "elements": [
+        {
+          "id": "1fc2b283",
+          "type": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "4553e3ba",
+              "type": "heading",
+              "settings": {
+                "title": "Programas Bocalán",
+                "align": "center"
+              }
+            },
+            {
+              "id": "12740916",
+              "type": "section",
+              "inner": true,
+              "settings": {
+                "layout": "full_width"
+              },
+              "elements": [
+                {
+                  "id": "26313bbc",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "space_between_widgets": 10,
+                    "background_background": "classic"
+                  },
+                  "elements": [
+                    {
+                      "id": "53023d72",
+                      "type": "image-carousel",
+                      "settings": {
+                        "carousel": [
+                          {
+                            "id": 90,
+                            "src": "/images/2022/08/Copia-de-D75A7912-1-1.webp"
+                          },
+                          {
+                            "id": 91,
+                            "src": "/images/2022/08/D75A7397.webp"
+                          },
+                          {
+                            "id": 92,
+                            "src": "/images/2022/08/foto-curso-de-entrenamiento-1.webp"
+                          }
+                        ],
+                        "thumbnail_size": "full",
+                        "slides_to_show": "1",
+                        "navigation": "arrows",
+                        "autoplay": "no",
+                        "infinite": "no",
+                        "speed": 0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "28332916",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "space_between_widgets": 10,
+                    "background_background": "classic"
+                  },
+                  "elements": [
+                    {
+                      "id": "599b5cc6",
+                      "type": "heading",
+                      "settings": {
+                        "title": "Perros de Asistencia",
+                        "align": "left"
+                      }
+                    },
+                    {
+                      "id": "62a5ebba",
+                      "type": "text-editor",
+                      "settings": {
+                        "editor": "<p>Los Perros de Asistencia son ayudas técnicas que se entrenan para mejorar la calidad de vida y la autonomía de personas con discapacidad. En Bocalán Argentina llevamos entregados más de 40 Perros de Asistencia a niños con CEA menores de 10 años y a personas con movilidad reducida. </p>"
+                      }
+                    },
+                    {
+                      "id": "71c674ca",
+                      "type": "button",
+                      "settings": {
+                        "text": "Más info",
+                        "link": {
+                          "url": "/contacto/",
+                          "external": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "7621e631",
+              "type": "section",
+              "inner": true,
+              "settings": {
+                "layout": "full_width",
+                "reverse_order_mobile": "reverse-mobile"
+              },
+              "elements": [
+                {
+                  "id": "6eeff06e",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "space_between_widgets": 10,
+                    "background_background": "classic"
+                  },
+                  "elements": [
+                    {
+                      "id": "83d7c36",
+                      "type": "heading",
+                      "settings": {
+                        "title": "Intervenciones Asistidas con Animales",
+                        "align": "left"
+                      }
+                    },
+                    {
+                      "id": "277c572f",
+                      "type": "text-editor",
+                      "settings": {
+                        "editor": "<p>En nuestro consultorio de Villa Luro brindamos sesiones de terapias asistida con animales. El objetivo de estas intervenciones es mejorar la calidad de vida de las personas que concurren y motivar el proceso de habilitación o rehabilitación de las personas con discapacidad. </p><p>Nuestro equipo está formado por profesionales de la salud específicamente capacitados para poder realizar este tipo de intervenciones; y a su vez, hay técnicos formados para poder ser parte de una sesión terapéutica y perros específicamente seleccionados, educados y entrenados para formar parte del equipo de intervenciones asistidas.</p>"
+                      }
+                    },
+                    {
+                      "id": "555ab758",
+                      "type": "button",
+                      "settings": {
+                        "text": "Más info",
+                        "link": {
+                          "url": "/contacto/",
+                          "external": false
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "6e8f4bf8",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "space_between_widgets": 10,
+                    "background_background": "classic",
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "6f29b5d9",
+                      "type": "image-carousel",
+                      "settings": {
+                        "carousel": [
+                          {
+                            "id": 39,
+                            "src": "/images/2022/08/IAA2.webp"
+                          },
+                          {
+                            "id": 38,
+                            "src": "/images/2022/08/intervenci-1.webp"
+                          }
+                        ],
+                        "thumbnail_size": "full",
+                        "slides_to_show": "1",
+                        "navigation": "arrows",
+                        "autoplay": "no",
+                        "infinite": "no",
+                        "speed": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "23cd574e",
+              "type": "button",
+              "settings": {
+                "text": "Conocé todos nuestros programas",
+                "align": "center",
+                "link": {
+                  "url": "/programas/",
+                  "external": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65856d61",
+      "type": "section",
+      "settings": {
+        "animation_duration": "fast",
+        "animation_delay": 100,
+        "height": "min-height",
+        "column_position": "stretch",
+        "layout": "full_width",
+        "shape_divider_bottom": "curve-asymmetrical"
+      },
+      "elements": [
+        {
+          "id": "1df81f8e",
+          "type": "column",
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 30,
+            "animation_duration": "slow",
+            "animation_delay": 1500
+          },
+          "elements": [
+            {
+              "id": "593e6ddf",
+              "type": "heading",
+              "settings": {
+                "title": "Main Sponsors",
+                "align": "center"
+              }
+            },
+            {
+              "id": "8b53acc",
+              "type": "divider",
+              "settings": {
+                "align": "center",
+                "text": "Divider"
+              }
+            },
+            {
+              "id": "436231f2",
+              "type": "section",
+              "inner": true,
+              "settings": {},
+              "elements": [
+                {
+                  "id": "588115e0",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size_mobile": 50,
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "2266ee02",
+                      "type": "image",
+                      "settings": {
+                        "image": {
+                          "src": "/images/2022/08/logo-111642424-1596488457-689f7430b93d90fae229d89616d13f441596488457.png-_1_-large.webp",
+                          "alt": ""
+                        },
+                        "link_to": "custom",
+                        "link": {
+                          "url": "https://tienda.pawnia.com.ar/",
+                          "external": false
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "6fac3950",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size_mobile": 50,
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "3047e566",
+                      "type": "image",
+                      "settings": {
+                        "image": {
+                          "src": "/images/2022/09/2-removebg-preview-large.webp",
+                          "alt": ""
+                        },
+                        "link_to": "custom",
+                        "link": {
+                          "url": "https://www.eukanuba.com/ar",
+                          "external": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "20a94843",
+          "type": "column",
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 39.332,
+            "animation_duration": "slow",
+            "animation_delay": 1500
+          },
+          "elements": [
+            {
+              "id": "45573552",
+              "type": "heading",
+              "settings": {
+                "title": "amigos de bocalán",
+                "align": "center"
+              }
+            },
+            {
+              "id": "15e1ba7",
+              "type": "divider",
+              "settings": {
+                "align": "center",
+                "text": "Divider"
+              }
+            },
+            {
+              "id": "7772104e",
+              "type": "section",
+              "inner": true,
+              "settings": {
+                "layout": "full_width",
+                "gap": "no"
+              },
+              "elements": [
+                {
+                  "id": "17c6dc81",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size_mobile": 34,
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "2553c6ff",
+                      "type": "image",
+                      "settings": {
+                        "image": {
+                          "src": "/images/2022/09/ca7963_f88b5f85a571428e8c53cb6d71f59605_mv2-removebg-preview-large.webp",
+                          "alt": ""
+                        },
+                        "link_to": "custom",
+                        "link": {
+                          "url": "https://www.cvpaunero.com/",
+                          "external": false
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "6936d7f3",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size_mobile": 33,
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "44f0836f",
+                      "type": "image",
+                      "settings": {
+                        "image": {
+                          "src": "/images/2022/09/12.webp",
+                          "alt": ""
+                        },
+                        "image_size": "full"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "54bd889c",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size_mobile": 33,
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "244f925a",
+                      "type": "image",
+                      "settings": {
+                        "image": {
+                          "src": "/images/2022/09/11-removebg-preview.webp",
+                          "alt": ""
+                        },
+                        "image_size": "full",
+                        "link_to": "custom",
+                        "link": {
+                          "url": "https://labyes.com/",
+                          "external": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "20b95f18",
+          "type": "column",
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 30,
+            "animation_duration": "slow",
+            "animation_delay": 1500
+          },
+          "elements": [
+            {
+              "id": "4dc19b9f",
+              "type": "heading",
+              "settings": {
+                "title": "acompañan ",
+                "align": "center"
+              }
+            },
+            {
+              "id": "3357ea2a",
+              "type": "divider",
+              "settings": {
+                "align": "center",
+                "text": "Divider"
+              }
+            },
+            {
+              "id": "15d696b0",
+              "type": "section",
+              "inner": true,
+              "settings": {},
+              "elements": [
+                {
+                  "id": "2d6c7ffc",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size_mobile": 50,
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "7a2307c4",
+                      "type": "image",
+                      "settings": {
+                        "image": {
+                          "src": "/images/2022/09/8-medium_large.webp",
+                          "alt": ""
+                        },
+                        "image_size": "medium_large",
+                        "link_to": "custom",
+                        "link": {
+                          "url": "https://emova.com.ar/",
+                          "external": false
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "474fe82",
+                  "type": "column",
+                  "inner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size_mobile": 50,
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "2fe170aa",
+                      "type": "image",
+                      "settings": {
+                        "image": {
+                          "src": "/images/2022/09/irsa-propiedades-comerciales-squarelogo-1635952195708-removebg-preview-large.webp",
+                          "alt": ""
+                        },
+                        "link_to": "custom",
+                        "link": {
+                          "url": "https://www.irsa.com.ar/",
+                          "external": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

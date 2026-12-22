@@ -1,0 +1,14 @@
+---
+import { imageSize } from '../../lib/elements';
+const { s } = Astro.props;
+const src = s.author_avatar?.src;
+const Name = s.author_name_tag ?? 'h4';
+const bio = (s.author_bio ?? '').trim();
+---
+<div class="elementor-author-box">
+  {src && <div class="elementor-author-box__avatar"><img src={src} alt={s.author_name ?? ''} {...imageSize(src)} loading="lazy" decoding="async" /></div>}
+  <div class="elementor-author-box__text">
+    {s.author_name && <div><Name class="elementor-author-box__name">{s.author_name}</Name></div>}
+    {bio && <div class="elementor-author-box__bio"><p set:html={bio.replace(/\n/g, '<br>')} /></div>}
+  </div>
+</div>

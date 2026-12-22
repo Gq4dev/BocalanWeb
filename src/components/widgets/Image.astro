@@ -1,0 +1,10 @@
+---
+import { imageSize, linkAttrs } from '../../lib/elements';
+const { s } = Astro.props;
+const { src, alt } = s.image ?? {};
+const Wrapper = s.link ? 'a' : 'span';
+---
+{src && (
+  <Wrapper {...linkAttrs(s.link)}><img src={src} alt={alt} {...imageSize(src)} loading="lazy" decoding="async" /></Wrapper>
+)}
+{s.caption && <p class="widget-image-caption">{s.caption}</p>}

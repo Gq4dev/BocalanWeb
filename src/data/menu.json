@@ -1,0 +1,114 @@
+[
+  {
+    "label": "Inicio",
+    "url": "/"
+  },
+  {
+    "label": "Nosotros",
+    "url": "/nosotros/",
+    "children": [
+      {
+        "label": "Equipo profesional",
+        "url": "/nosotros/#equipo"
+      },
+      {
+        "label": "Staff canino",
+        "url": "/nosotros/#staff"
+      },
+      {
+        "label": "Certificaciones",
+        "url": "/nosotros/#certificaciones"
+      },
+      {
+        "label": "Membresías",
+        "url": "/nosotros/#membresia"
+      },
+      {
+        "label": "Reconocimientos",
+        "url": "/nosotros/#reconocimientos"
+      }
+    ]
+  },
+  {
+    "label": "Programas",
+    "url": "/programas/",
+    "children": [
+      {
+        "label": "IAA – INTERVENCIONES ASISTIDAS CON ANIMALES",
+        "url": "/iaa-intervenciones-asistidas-con-animales/"
+      },
+      {
+        "label": "Perros de Asistencia",
+        "url": "/perros-de-asistencia/"
+      },
+      {
+        "label": "Perro de soporte emocional",
+        "url": "/perro-de-soporte-emocional/"
+      },
+      {
+        "label": "Perros de asistencia judicial",
+        "url": "/perros-de-asistencia-judicial/"
+      },
+      {
+        "label": "Entrenamiento de mascotas",
+        "url": "/entrenamiento-de-mascota/"
+      },
+      {
+        "label": "Perros de familia",
+        "url": "/perros-de-familia/"
+      }
+    ]
+  },
+  {
+    "label": "Capacitaciones",
+    "url": "/capacitacion/",
+    "children": [
+      {
+        "label": "INTERVENCIONES ASISTIDAS CON ANIMALES",
+        "url": "/capacitacion/#intervencion"
+      },
+      {
+        "label": "ENTRENAMIENTO DE PERROS DE ASISTENCIA",
+        "url": "/capacitacion/#asistnecia"
+      }
+    ]
+  },
+  {
+    "label": "Colaborá",
+    "url": "/colabora/",
+    "children": [
+      {
+        "label": "Doná",
+        "url": "/colabora/#dona"
+      },
+      {
+        "label": "Voluntarios",
+        "url": "/colabora/#voluntarios"
+      },
+      {
+        "label": "Familias de Socialización",
+        "url": "/colabora/#familia"
+      },
+      {
+        "label": "Empresas",
+        "url": "/colabora/#empresa"
+      }
+    ]
+  },
+  {
+    "label": "Prensa",
+    "url": "/prensa/"
+  },
+  {
+    "label": "Aula Virtual",
+    "url": "https://bocalanvirtual.org/autogestion/login/index.php"
+  },
+  {
+    "label": "Contacto",
+    "url": "/contacto/"
+  },
+  {
+    "label": "Preguntas frecuentes",
+    "url": "/preguntas-frecuentes/"
+  }
+]
