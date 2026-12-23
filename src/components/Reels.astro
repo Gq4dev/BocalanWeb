@@ -1,0 +1,17 @@
+---
+import VideoList from './VideoList.astro';
+import channel from '../data/videos.json';
+import { instagramVideos } from '../videos';
+/** `limit` keeps the section short on pages where it is not the main content. */
+interface Props { limit?: number }
+const { title, url, label } = channel.instagram;
+---
+<section class="reels" id="instagram">
+  <div class="wrap">
+    <div class="videos-head">
+      <h2>{title}</h2>
+      <a class="button button-blue" href={url}>{label}</a>
+    </div>
+    <VideoList videos={instagramVideos.slice(0, Astro.props.limit)} />
+  </div>
+</section>

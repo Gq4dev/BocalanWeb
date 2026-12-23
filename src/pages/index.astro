@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Badge from '../components/Badge.astro';
+import Reels from '../components/Reels.astro';
 import VideoList from '../components/VideoList.astro';
 import channel from '../data/videos.json';
 import { homeVideos } from '../videos';
@@ -87,6 +88,8 @@ const { seo, hero, needs, paths, stories, about, help, training, sponsors } = ho
       <a class="plain" href="/noticias/#videos">Ver más videos</a>
     </div>
   </section>
+
+  <Reels limit={3} />
 
   <section class="about">
     <img class="about-photo" src={about.image.src} {...size(about.image.src)} alt={about.image.alt} loading="lazy" />
